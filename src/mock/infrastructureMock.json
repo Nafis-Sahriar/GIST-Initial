@@ -1,0 +1,37 @@
+{
+  "eyebrow": "CAMPUS & FACILITIES",
+  "title": "Campus Infrastructure & Training Labs",
+  "description": "Purpose-built classrooms, hands-on solar PV and EV charging laboratories, and industrial testing facilities designed for practical industry training.",
+  "items": [
+    {
+      "id": "infra_001",
+      "title": "DIU Ashulia Smart City — Primary Training Campus",
+      "description": "All classroom instruction, laboratory sessions, PVsyst modeling, and EV charger commissioning take place across solar-assisted campus classrooms and dedicated engineering suites.",
+      "imageUrl": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png"
+    },
+    {
+      "id": "infra_002",
+      "title": "Rooftop Solar PV & Hybrid Inverter Lab",
+      "description": "Operational demonstration PV rooftop array featuring monocrystalline and bifacial LESSO modules, commercial string and hybrid inverters, live telemetry monitoring, and earthing test points.",
+      "imageUrl": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png"
+    },
+    {
+      "id": "infra_003",
+      "title": "Industrial Training Facility — GESL Gazipur",
+      "description": "Live industrial energy plant in Gazipur Sadar where trainees practice commercial plant audits, EV charger assembly workflows, LFP battery testing, and utility protection commissioning.",
+      "imageUrl": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png"
+    },
+    {
+      "id": "infra_004",
+      "title": "EV Charging & Power Diagnostics Bay",
+      "description": "Dedicated AC Level 2 and DC Fast Charger commissioning bay equipped with BYD EVSE units, Type B RCD fault-simulation benches, and full arc-flash & lockout/tagout safety gear.",
+      "imageUrl": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png"
+    },
+    {
+      "id": "infra_005",
+      "title": "Engineering Simulation, CAD & Corporate Training Center",
+      "description": "Workstation laboratories running PVsyst, AutoCAD Electrical, Odoo ERP, AI productivity suites, and PLC/SCADA engineering software alongside seminar rooms in Uttara, Dhaka.",
+      "imageUrl": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png"
+    }
+  ]
+}

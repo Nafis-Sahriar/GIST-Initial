@@ -1,15 +1,20 @@
 import mockCurriculum from "@/mock/curriculumMock.json";
-import mockFutureCourses from "@/mock/futureCoursesMock.json";
 import mockPartners from "@/mock/partnersMock.json";
 import mockTestimonials from "@/mock/testimonialsMock.json";
 import mockFAQs from "@/mock/faqMock.json";
 import mockProgress from "@/mock/progressMock.json";
 import mockGallery from "@/mock/galleryMock.json";
-import mockFlagship from "@/mock/flagshipMock.json";
 import mockCompletedBatches from "@/mock/completedBatchesMock.json";
 import mockSuccessStories from "@/mock/successStoriesMock.json";
 import campusPartnerMock from "@/mock/campusPartnerMock.json";
 import brandPartnersMock from "@/mock/brandPartnersMock.json";
+import coursesDataMock from "@/mock/coursesDataMock.json";
+import mockHomepageStats from "@/mock/homepageStatsMock.json";
+import mockInfrastructure from "@/mock/infrastructureMock.json";
+import {
+  enrichCatalogCourses,
+  enrichCourse,
+} from "@/lib/utils/courseHelpers";
 
 
 const DRF_BASE_URL = process.env.NEXT_PUBLIC_DRF_API_URL;
@@ -34,29 +39,6 @@ export async function getCurriculum(featuredOnly = false) {
 
   return featuredOnly
     ? data.results.filter((item) => item.is_featured).slice(0, 4)
-    : data.results;
-}
-
-// 2. Future Courses
-export async function getFutureCourses(tierSlug = null) {
-  if (!DRF_BASE_URL) {
-    return tierSlug
-      ? mockFutureCourses.filter((course) => course.tier === tierSlug)
-      : mockFutureCourses;
-  }
-
-  const res = await fetch(`${DRF_BASE_URL}/api/future-courses/`, {
-    cache: "no-store",
-  });
-
-  if (!res.ok) {
-    throw new Error("Failed to fetch future courses.");
-  }
-
-  const data = await res.json();
-
-  return tierSlug
-    ? data.results.filter((course) => course.tier === tierSlug)
     : data.results;
 }
 
@@ -150,11 +132,6 @@ export async function getGalleryImages() {
   return data.results;
 }
 
-// 8. Flagship Program (Mock Only)
-export async function getFlagshipProgram() {
-  return mockFlagship;
-}
-
 // 9. Admission Data
 export async function getAdmissionData() {
   const DRF_BASE_URL = process.env.NEXT_PUBLIC_DRF_API_URL;
@@ -177,26 +154,69 @@ export async function getAdmissionData() {
   return await res.json();
 }
 
-// 10. Courses 
-export async function getCourses() {
-  const DRF_BASE_URL = process.env.NEXT_PUBLIC_DRF_API_URL;
-  
-  if (!DRF_BASE_URL) {
-    return []; 
+// 10. Universal Course Catalog & Courses (Backend-ready; currently returning local mock data)
+export async function getCourseCatalog() {
+  // TODO: Uncomment when Django backend endpoint `/api/course-catalog/` is ready
+  /*
+  const apiUrl = process.env.NEXT_PUBLIC_DRF_API_URL;
+  if (apiUrl) {
+    try {
+      const res = await fetch(`${apiUrl}/api/course-catalog/`, {
+        next: { revalidate: 60 },
+      });
+      if (!res.ok) {
+        console.error(`Failed to fetch course catalog: ${res.status}`);
+        return {
+          categories: [],
+          courses: [],
+          instructors: [],
+          organizations: [],
+          courseBatches: [],
+        };
+      }
+      return await res.json();
+    } catch (error) {
+      console.error("Error fetching course catalog:", error);
+      return {
+        categories: [],
+        courses: [],
+        instructors: [],
+        organizations: [],
+        courseBatches: [],
+      };
+    }
   }
+  */
+  return coursesDataMock || {
+    categories: [],
+    courses: [],
+    instructors: [],
+    organizations: [],
+    courseBatches: [],
+  };
+}
 
-  const res = await fetch(`${DRF_BASE_URL}/api/courses/`, {
-    // Replace cache: "no-store" with a revalidation timer
-    next: { revalidate: 60 },
-  });
+export async function getCourses({ includeDrafts = true } = {}) {
+  const catalog = await getCourseCatalog();
+  return enrichCatalogCourses(catalog, { includeDrafts });
+}
 
-  if (!res.ok) {
-    console.error("Failed to fetch courses.");
-    return [];
+export async function getFlagshipCourses({ includeDrafts = true } = {}) {
+  const courses = await getCourses({ includeDrafts });
+  return courses.filter((course) => course?.isFlagship === true);
+}
+
+export async function getCourseBySlug(slug, { includeDrafts = true } = {}) {
+  if (!slug) return null;
+  const catalog = await getCourseCatalog();
+  const rawCourse = (catalog?.courses || []).find(
+    (course) => course?.slug === slug
+  );
+  if (!rawCourse) return null;
+  if (!includeDrafts && rawCourse?.publication?.isPublished !== true) {
+    return null;
   }
-
-  const data = await res.json();
-  return data.results || [];
+  return enrichCourse(rawCourse, catalog);
 }
 
 // 11. Alumni 
@@ -359,4 +379,55 @@ export async function getBrandPartners() {
   }
   */
   return Array.isArray(brandPartnersMock) ? brandPartnersMock : [];
+}
+
+// 18. Homepage Key Figures Strip (Backend-ready; currently returning local mock data)
+export async function getHomepageStats() {
+  // TODO: Uncomment when backend endpoint `/api/homepage-stats/` is ready
+  /*
+  const apiUrl = process.env.NEXT_PUBLIC_DRF_API_URL;
+  if (apiUrl) {
+    try {
+      const res = await fetch(`${apiUrl}/api/homepage-stats/`, {
+        next: { revalidate: 60 },
+      });
+      if (!res.ok) {
+        console.error(`Failed to fetch homepage stats: ${res.status}`);
+        return [];
+      }
+      const data = await res.json();
+      return Array.isArray(data) ? data : data?.results || data?.stats || [];
+    } catch (error) {
+      console.error("Error fetching homepage stats:", error);
+      return [];
+    }
+  }
+  */
+  return Array.isArray(mockHomepageStats) ? mockHomepageStats : [];
+}
+
+// 19. Infrastructure & Campus Facilities (Backend-ready; currently returning local mock data)
+export async function getInfrastructure() {
+  // TODO: Uncomment when backend endpoint `/api/infrastructure/` is ready
+  /*
+  const apiUrl = process.env.NEXT_PUBLIC_DRF_API_URL;
+  if (apiUrl) {
+    try {
+      const res = await fetch(`${apiUrl}/api/infrastructure/`, {
+        next: { revalidate: 60 },
+      });
+      if (!res.ok) {
+        console.error(`Failed to fetch infrastructure: ${res.status}`);
+        return null;
+      }
+      return await res.json();
+    } catch (error) {
+      console.error("Error fetching infrastructure:", error);
+      return null;
+    }
+  }
+  */
+  return mockInfrastructure && typeof mockInfrastructure === "object"
+    ? mockInfrastructure
+    : null;
 }

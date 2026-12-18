@@ -17,7 +17,7 @@ export default async function FeaturedCoursesSection() {
     return null;
   }
 
-  const featured = courses.filter((course) => course?.is_featured);
+  const featured = courses.filter((course) => course?.basicInfo?.featured === true);
   const displayCourses = featured.length > 0 ? featured : courses;
 
   return (

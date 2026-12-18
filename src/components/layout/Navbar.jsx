@@ -44,7 +44,7 @@ const STRENGTH_COLUMNS = [
   {
     heading: "Institutional Pillars",
     links: [
-      { label: "Infrastructure", href: "/our-strength#infrastructure" },
+      { label: "Infrastructure", href: "/infrastructure" },
       { label: "Market Landscape", href: "/our-strength#market-landscape" },
       { label: "Governance", href: "/our-strength#governance" },
       { label: "Sustainability", href: "/our-strength#sustainability" },
@@ -144,7 +144,6 @@ export default function Navbar() {
 
   const hasDarkHero =
     pathname === "/" ||
-    pathname === "/flagship-program" ||
     (pathname.startsWith("/courses/") && pathname !== "/courses") ||
     (pathname.startsWith("/completed-batches/") &&
       pathname !== "/completed-batches");
@@ -158,6 +157,7 @@ export default function Navbar() {
   const isAboutActive = pathname.startsWith("/about");
   const isStrengthActive =
     pathname === "/our-strength" ||
+    pathname === "/infrastructure" ||
     pathname === "/curriculum" ||
     pathname === "/career" ||
     pathname === "/partners" ||

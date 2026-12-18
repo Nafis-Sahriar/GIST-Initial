@@ -36,7 +36,7 @@ export default function MarketLandscapeSection() {
   return (
     <section
       id="market-landscape"
-      className="py-24 bg-brand-white text-brand-charcoal selection:bg-brand-forest selection:text-brand-white scroll-mt-20 border-t border-brand-sage"
+      className="pt-28 sm:pt-32 pb-20 sm:pb-24 bg-brand-white text-brand-charcoal selection:bg-brand-forest selection:text-brand-white scroll-mt-20"
     >
       <div className="w-[90%] max-w-7xl mx-auto">
         <div className="max-w-3xl mb-12 lg:mb-16">

@@ -4,7 +4,6 @@ import CompletedBatchesSection from "@/components/homepage/CompletedBatchesSecti
 import Ecosystem from "@/components/homepage/Ecosystem";
 import FeaturedCoursesSection from "@/components/homepage/FeaturedCoursesSection";
 import FeaturedCurriculum from "@/components/homepage/FeaturedCurriculum";
-import FlagshipTeaser from "@/components/homepage/FlagshipTeaser";
 import Foreword from "@/components/homepage/Foreword";
 import GraduationGallery from "@/components/homepage/GraduationGallery";
 import MobileQuickNav from "@/components/homepage/MobileQuickNav";
@@ -24,9 +23,6 @@ export default function Home() {
       </ScrollReveal>
       <ScrollReveal>
         <Foreword />
-      </ScrollReveal>
-      <ScrollReveal>
-        <FlagshipTeaser />
       </ScrollReveal>
       <ScrollReveal className="md:hidden">
         <MobileQuickNav />

@@ -1,23 +1,33 @@
 import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
-import { getAdmissionData } from "@/lib/api/ServerFetch";
+import { getAdmissionData, getHomepageStats } from "@/lib/api/ServerFetch";
 import AdmissionCountdown from "./AdmissionCountDown";
 
-const keyFigures = [
-  { value: "14", label: "Day Flagship (Offline & Online)" },
-  { value: "3", label: "Vendor Partners" },
-  { value: "10K+", label: "Employer Network" },
-  { value: "5,000+", label: "Target Grads" },
-];
+const DESKTOP_GRID_COLS = {
+  1: "lg:grid-cols-1",
+  2: "lg:grid-cols-2",
+  3: "lg:grid-cols-3",
+  4: "lg:grid-cols-4",
+};
 
 export default async function Banner() {
-  let admissionData = null;
+  const [admissionData, rawStats] = await Promise.all([
+    getAdmissionData().catch((error) => {
+      console.error("Failed to fetch admission deadline:", error);
+      return null;
+    }),
+    getHomepageStats().catch((error) => {
+      console.error("Failed to fetch homepage stats:", error);
+      return [];
+    }),
+  ]);
 
-  try {
-    admissionData = await getAdmissionData();
-  } catch (error) {
-    console.error("Failed to fetch admission deadline:", error);
-  }
+  const stats = Array.isArray(rawStats)
+    ? rawStats.filter((item) => item && (item.value || item.label))
+    : [];
+
+  const mobileColsClass = stats.length === 1 ? "grid-cols-1" : "grid-cols-2";
+  const desktopColsClass = DESKTOP_GRID_COLS[stats.length] || "lg:grid-cols-5";
 
   const isAvailable = admissionData?.is_available ?? true;
   const targetDateStr =
@@ -82,7 +92,7 @@ export default async function Banner() {
                 href="/flagship-program"
                 className="inline-flex items-center gap-2 bg-brand-forest hover:bg-brand-forest-dark text-brand-white text-sm sm:text-base font-semibold px-6 py-3 rounded-lg transition-colors"
               >
-                <span>Enroll in 14-Day Program</span>
+                <span>Explore Flagship Programs</span>
                 <FiArrowRight className="w-4 h-4 shrink-0" />
               </Link>
               <Link
@@ -107,23 +117,35 @@ export default async function Banner() {
       </section>
 
       {/* 2. Flush White Institutional Figures Strip */}
-      <section className="w-full bg-brand-white border-b border-brand-sage">
-        <div className="w-[92%] max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-brand-sage">
-          {keyFigures.map((item) => (
-            <div
-              key={item.label}
-              className="py-6 sm:py-8 px-4 sm:px-6 lg:first:pl-0 lg:last:pr-0 odd:border-r odd:border-brand-sage lg:odd:border-r-0"
-            >
-              <p className="text-2xl sm:text-3xl font-bold text-brand-forest tracking-tight">
-                {item.value}
-              </p>
-              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-charcoal/65">
-                {item.label}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+      {stats.length > 0 && (
+        <section className="w-full bg-brand-white border-b border-brand-sage">
+          <div
+            className={`w-[92%] max-w-7xl mx-auto grid ${mobileColsClass} ${desktopColsClass} divide-y lg:divide-y-0 lg:divide-x divide-brand-sage`}
+          >
+            {stats.map((item, idx) => (
+              <div
+                key={item.id || item.label || item.value || idx}
+                className={`py-6 sm:py-8 px-4 sm:px-6 lg:first:pl-0 lg:last:pr-0 ${
+                  stats.length > 1
+                    ? "odd:border-r odd:border-brand-sage lg:odd:border-r-0"
+                    : ""
+                }`}
+              >
+                {item.value ? (
+                  <p className="text-2xl sm:text-3xl font-bold text-brand-forest tracking-tight">
+                    {item.value}
+                  </p>
+                ) : null}
+                {item.label ? (
+                  <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-charcoal/65">
+                    {item.label}
+                  </p>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </>
   );
 }

@@ -1,0 +1,1961 @@
+{
+  "categories": [
+    {
+      "id": "cat_001",
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "id": "cat_002",
+      "name": "Enterprise Solutions",
+      "slug": "enterprise-solutions"
+    },
+    {
+      "id": "cat_003",
+      "name": "Design & Creativity",
+      "slug": "design-creativity"
+    },
+    {
+      "id": "cat_004",
+      "name": "Renewable Energy",
+      "slug": "renewable-energy"
+    },
+    {
+      "id": "cat_005",
+      "name": "Industrial Automation",
+      "slug": "industrial-automation"
+    }
+  ],
+
+  "courses": [
+    {
+      "id": "course_001",
+      "slug": "ai-for-professional-training",
+
+      "basicInfo": {
+        "title": "AI for Professional Training",
+        "subtitle": "Advanced AI Applications for Sector-Based Productivity, Research, Analysis & Business Innovation",
+        "categoryId": "cat_001",
+        "description": "A practical, sector-oriented professional development programme designed to equip participants with advanced capabilities in applying Artificial Intelligence to research, business analysis, software development, marketing, design, accounting, human resource management and administrative operations.",
+        "fullDescription": "The programme focuses on practical AI applications, advanced prompt engineering, research and data intelligence, workflow automation, content and solution development, and responsible AI implementation. Participants will work with relevant AI platforms and complete practical assignments based on their respective professional fields.",
+        "level": "intermediate_to_advanced",
+        "tags": [
+          "Artificial Intelligence",
+          "Prompt Engineering",
+          "Business Intelligence",
+          "Workflow Automation",
+          "Professional Development"
+        ],
+        "featured": true,
+        "isFlagship": true
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+        "banner": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+        "curriculumUrl": "/Course_Curriculum_Solar_Online_Batch.pdf",
+        "videoUrl": "https://www.youtube.com/embed/aF0rtG7b3XQ?si=9rbmJMLBqqPhDJk_",
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 4,
+          "unit": "days",
+          "display": "4 Days"
+        },
+        "totalLearningHours": 12,
+        "classDuration": {
+          "value": 3,
+          "unit": "hours",
+          "display": "3 Hours per Day"
+        },
+        "trainingFormat": {
+          "type": "hybrid",
+          "modes": [
+            "online",
+            "offline"
+          ],
+          "description": "3 Days Online + 1 Day Offline Practical"
+        },
+        "language": [
+          "Bangla"
+        ],
+        "prerequisites": [
+          "Basic computer literacy",
+          "Familiarity with professional or academic work"
+        ]
+      },
+
+      "audience": {
+        "description": "Designed for professionals, researchers, academics and individuals interested in applying AI to their respective professional fields.",
+        "targetParticipants": [
+          "Researchers and Academics",
+          "Business Analysts",
+          "Programmers and Developers",
+          "Brand and Marketing Professionals",
+          "Designers and Creative Professionals",
+          "Business Professionals and Entrepreneurs",
+          "Accountants and Finance Professionals",
+          "HR and Administrative Professionals"
+        ]
+      },
+
+      "instructorAssignments": [
+        {
+          "instructorId": "instructor_mustafa_hasan",
+          "role": "AI & Automation Lead",
+          "order": 1
+        },
+        {
+          "instructorId": "instructor_md_akhtaruzzaman",
+          "role": "Applied Data & Research Specialist",
+          "order": 2
+        }
+      ],
+
+      "organizationIds": [],
+
+      "curriculum": {
+        "displayType": "daily",
+        "units": [
+          {
+            "id": "ai_unit_001",
+            "title": "Advanced AI Foundations & Prompt Engineering",
+            "day": 1,
+            "mode": "online",
+            "duration": null,
+            "topics": [
+              "Explore the architecture and real-world capabilities of modern Generative AI and Large Language Models across enterprise tasks.",
+              "Compare leading AI platforms (ChatGPT, Claude, Gemini, and Microsoft Copilot) to select the right tool for specific workplace deliverables.",
+              "Structure role-based instructions and layered context windows to eliminate generic outputs in professional work.",
+              "Apply zero-shot and few-shot prompting techniques using domain examples from business, research, and operations.",
+              "Practice iterative prompt refinement workflows to standardize formatting, tone, and factual precision.",
+              "Build and organize a reusable personal prompt library tailored to recurring departmental responsibilities."
+            ],
+            "practicalOutput": "Personal library of 10 tested professional prompts."
+          },
+          {
+            "id": "ai_unit_002",
+            "title": "AI-Powered Writing, Research & Document Intelligence",
+            "day": 2,
+            "mode": "online",
+            "duration": null,
+            "topics": [
+              "Draft clear executive correspondence, policy memos, and bilingual Bangla-English communications using structured AI review loops.",
+              "Synthesize lengthy technical reports, contracts, and policy documents into actionable executive briefs.",
+              "Set up source-grounded research workspaces in NotebookLM and Perplexity to query verified reference collections with citations.",
+              "Generate structured meeting minutes, risk logs, and follow-up action trackers directly from session notes.",
+              "Verify AI-generated claims through systematic fact-checking protocols and primary-source cross-referencing."
+            ],
+            "practicalOutput": "One-page professional brief, research summary, email and action list."
+          },
+          {
+            "id": "ai_unit_003",
+            "title": "AI-Powered Data Analysis & Sector-Based Applications",
+            "day": 3,
+            "mode": "online",
+            "duration": null,
+            "topics": [
+              "Clean messy tabular datasets, normalize inconsistent columns, and prepare structured spreadsheets for analysis.",
+              "Generate complex Excel and Google Sheets formulas, conditional lookups, and pivot summaries through natural-language prompts.",
+              "Design clear charts and executive visual summaries to communicate operational KPIs and trends.",
+              "Apply AI workflows to financial statement checks, budgeting variance reviews, and accounting reconciliations.",
+              "Run customer segmentation, campaign messaging audits, and competitive market scans for brand and marketing teams.",
+              "Automate literature synthesis and quantitative coding support for academic and institutional research.",
+              "Streamline HR screening rubrics, SOP documentation, and administrative scheduling templates.",
+              "Evaluate a real sector-specific operational bottleneck and prototype a repeatable AI solution."
+            ],
+            "practicalOutput": "Analyzed dataset, three visualizations and a sector-relevant insight report."
+          },
+          {
+            "id": "ai_unit_004",
+            "title": "Advanced Practical AI Lab, Custom Assistants & Workflow Automation",
+            "day": 4,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Configure custom AI assistants loaded with role-specific knowledge bases, SOPs, and response guardrails.",
+              "Produce executive slide decks and visual communication assets rapidly using Gamma and Canva AI.",
+              "Use AI coding assistants and Google Apps Script to automate repetitive spreadsheet reporting and email notifications.",
+              "Implement data-privacy safeguards, bias checks, and responsible AI governance before presenting a final sector project."
+            ],
+            "practicalOutput": "One sector-specific AI project, a custom assistant or workflow prototype, and an AI workflow plan."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Design structured, context-rich prompts and select optimal AI platforms for specialized professional responsibilities.",
+        "Conduct source-grounded research, long-document synthesis, and bilingual reporting with verifiable accuracy.",
+        "Clean datasets, generate advanced spreadsheet formulas, and extract business intelligence insights for strategic decisions.",
+        "Integrate AI tools into programming, brand marketing, visual presentation, accounting, and HR/administrative workflows.",
+        "Build custom role-specific AI assistants and lightweight Google Apps Script automations while upholding responsible AI standards."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "AI Assistants",
+          "items": [
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Microsoft Copilot"
+          ]
+        },
+        {
+          "category": "Research & Knowledge",
+          "items": [
+            "NotebookLM",
+            "Perplexity",
+            "AI-powered research tools"
+          ]
+        },
+        {
+          "category": "Data & Analytics",
+          "items": [
+            "Microsoft Excel",
+            "Google Sheets",
+            "AI-assisted data analysis"
+          ]
+        },
+        {
+          "category": "Programming",
+          "items": [
+            "GitHub Copilot",
+            "AI coding assistants"
+          ]
+        },
+        {
+          "category": "Marketing & Content",
+          "items": [
+            "AI-assisted content creation",
+            "AI marketing platforms"
+          ]
+        },
+        {
+          "category": "Design & Presentation",
+          "items": [
+            "Canva AI",
+            "Gamma",
+            "Napkin AI"
+          ]
+        },
+        {
+          "category": "Automation",
+          "items": [
+            "Google Apps Script",
+            "Spreadsheet automation",
+            "Custom AI assistants"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Professional AI Application",
+          "description": "Apply AI to specialised professional responsibilities."
+        },
+        {
+          "title": "Research & Analysis",
+          "description": "Improve research, analysis and reporting capabilities."
+        },
+        {
+          "title": "Productivity Improvement",
+          "description": "Increase productivity and reduce repetitive manual work."
+        },
+        {
+          "title": "Business Solutions",
+          "description": "Develop AI-supported business and operational solutions."
+        },
+        {
+          "title": "Better Decision-Making",
+          "description": "Improve the quality and speed of professional decision-making."
+        },
+        {
+          "title": "Workflow Development",
+          "description": "Build practical AI workflows relevant to professional industries."
+        },
+        {
+          "title": "Responsible AI",
+          "description": "Use AI responsibly while maintaining professional standards."
+        }
+      ],
+
+      "assessment": {
+        "required": false,
+        "methods": [],
+        "completionCriteria": [],
+        "finalProject": "Sector-based final project and presentation"
+      },
+
+      "seo": {
+        "title": "AI for Professional Training | Greenery Institute",
+        "description": "Learn advanced AI applications, prompt engineering, research, business analysis and workflow automation.",
+        "keywords": [
+          "AI Training Bangladesh",
+          "Professional AI Course",
+          "Prompt Engineering",
+          "AI Training Dhaka"
+        ]
+      },
+
+      "publication": {
+        "status": "published",
+        "isPublished": true,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    },
+
+    {
+      "id": "course_002",
+      "slug": "odoo-retail-hr-payroll-training",
+
+      "basicInfo": {
+        "title": "Odoo for Retail Industry with HR & Payroll",
+        "subtitle": "Certified Odoo ERP Corporate Training - Package 1",
+        "categoryId": "cat_002",
+        "description": "A practical, hands-on Odoo ERP training programme designed for corporate teams, covering retail workflows from lead to cash and procure to pay, alongside complete HR and payroll operations.",
+        "fullDescription": "Retail businesses are moving from spreadsheets and disconnected tools to integrated ERP systems. This programme provides practical training in Odoo through real retail workflows, case studies and live exercises. It also covers employee records, attendance, leave management, salary structures and payroll processing.",
+        "level": "professional",
+        "tags": [
+          "Odoo",
+          "ERP",
+          "Retail Management",
+          "HR Management",
+          "Payroll",
+          "Corporate Training"
+        ],
+        "featured": true,
+        "isFlagship": true
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+        "banner": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+        "curriculumUrl": "/Course_Curriculum_Solar_Offline_Batch.pdf",
+        "videoUrl": "https://www.youtube.com/watch?v=aF0rtG7b3XQ",
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 7,
+          "unit": "days",
+          "display": "7 Days"
+        },
+        "totalLearningHours": 14,
+        "classDuration": {
+          "value": 2,
+          "unit": "hours",
+          "display": "2 Hours per Day"
+        },
+        "trainingFormat": {
+          "type": "offline",
+          "modes": [
+            "offline"
+          ],
+          "description": "Offline (Theory & Practical)"
+        },
+        "language": [],
+        "prerequisites": []
+      },
+
+      "audience": {
+        "description": "Designed for retail companies, ERP users, corporate teams and professionals working with Odoo.",
+        "targetParticipants": [
+          "Retail and distribution companies using or implementing Odoo",
+          "Sales, CRM and e-commerce executives",
+          "Procurement, store and warehouse managers",
+          "Accounts and finance professionals",
+          "POS and outlet managers",
+          "HR managers and HR executives",
+          "Payroll and compensation officers",
+          "Business owners",
+          "Operations managers",
+          "IT and ERP coordinators"
+        ]
+      },
+
+      "instructorAssignments": [
+        {
+          "instructorId": "instructor_kaushik_ahmed_apu",
+          "role": "Odoo Functional Consultant",
+          "order": 1
+        },
+        {
+          "instructorId": "instructor_ridwanur_rahman_rifat",
+          "role": "Odoo Trainer & Developer",
+          "order": 2
+        },
+        {
+          "instructorId": "instructor_aqil_mahmud",
+          "role": "Techno-Functional Expert",
+          "order": 3
+        }
+      ],
+
+      "organizationIds": [
+        "org_gist",
+        "org_softsync_erp"
+      ],
+
+      "curriculum": {
+        "displayType": "daily",
+        "units": [
+          {
+            "id": "odoo_unit_001",
+            "title": "Odoo Foundations & CRM",
+            "day": 1,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Navigate the Odoo workspace, module views, filters, and relational records across departments.",
+              "Configure multi-company settings, user profiles, and role-based access rights for operational security.",
+              "Design a customized CRM sales pipeline with stages aligned to B2B and retail lead qualification.",
+              "Convert inbound leads into opportunities with expected revenue tracking and probability scoring.",
+              "Schedule follow-up CRM activities, call logs, and team reminders for timely customer conversion."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "odoo_unit_002",
+            "title": "Sales Management",
+            "day": 2,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Set up retail product templates, size/color attributes, and SKU variants with automated cost tracking.",
+              "Configure dynamic pricelists, volume discounts, and seasonal promotional rules across customer tiers.",
+              "Execute the complete quotation-to-sales-order workflow and enforce order vs. delivery invoicing policies."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "odoo_unit_003",
+            "title": "Purchase & Inventory",
+            "day": 3,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Manage supplier catalogs, issue Requests for Quotation (RFQs), and approve vendor purchase orders.",
+              "Validate incoming warehouse receipts and schedule outgoing customer deliveries with barcode/lot control.",
+              "Structure multi-warehouse hierarchies, internal stock locations, and transit routes for retail branches.",
+              "Configure automated reordering rules (min/max thresholds) to prevent store stockouts.",
+              "Track real-time inventory valuation methods and reconcile stock adjustments cleanly."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "odoo_unit_004",
+            "title": "Accounting",
+            "day": 4,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Generate customer invoices directly from sales orders and register three-way matched vendor bills.",
+              "Configure VAT/tax rules, credit notes, and multi-channel customer and vendor payment journals.",
+              "Perform structured bank statement imports and automated payment reconciliation.",
+              "Review real-time Balance Sheet, Profit & Loss, and aged receivable/payable financial reports."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "odoo_unit_005",
+            "title": "Point of Sale & Final Assessment",
+            "day": 5,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Configure retail Point of Sale (POS) terminals, cash/card/mobile payment methods, and receipt layouts.",
+              "Open and close cashier POS sessions with automatic synchronization to branch inventory and accounting journals.",
+              "Complete an end-to-end retail simulation connecting CRM, Inventory, POS, and Accounting, followed by module evaluation."
+            ],
+            "practicalOutput": "Final assessment."
+          },
+          {
+            "id": "odoo_unit_006",
+            "title": "HR Management",
+            "day": 6,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Maintain centralized digital employee directories, department hierarchies, and reporting lines.",
+              "Run job postings and track applicants across custom recruitment evaluation stages.",
+              "Configure employee attendance check-ins, overtime tracking, and biometric/kiosk logs.",
+              "Set up periodic employee appraisal cycles, goal reviews, and manager feedback templates.",
+              "Automate annual leave allocations, holiday calendars, and manager approval workflows in Time Off."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "odoo_unit_007",
+            "title": "Payroll & Final Assessment",
+            "day": 7,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Define employee contracts, salary structures, allowances, and tax deduction rules for batch payslip generation.",
+              "Post automated payroll accounting entries to salary journals and complete the final payroll evaluation."
+            ],
+            "practicalOutput": "Final payroll assessment."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Execute integrated lead-to-cash and procure-to-pay business workflows across Odoo CRM, Sales, Purchase, and Inventory.",
+        "Configure retail Point of Sale (POS) outlets, multi-warehouse stock operations, and automated replenishment rules.",
+        "Manage customer invoicing, vendor billing, tax setup, bank reconciliation, and core financial reporting in Odoo Accounting.",
+        "Administer end-to-end employee lifecycle records, recruitment, attendance, leave approvals, and compliant payroll batches.",
+        "Prepare corporate retail and operations teams for real-world Odoo ERP deployment and live operational governance."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "ERP Platform",
+          "items": [
+            "Odoo ERP"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Joint Certification",
+          "description": "Joint GIST and Softsync ERP certificate upon passing the assessment and viva."
+        },
+        {
+          "title": "Internship Opportunity",
+          "description": "Internship opportunity after completing the course."
+        },
+        {
+          "title": "Job Placement Support",
+          "description": "Job placement support for candidates."
+        },
+        {
+          "title": "Post-Training Support",
+          "description": "Full support after course completion."
+        },
+        {
+          "title": "Odoo Verify Certificate Exam",
+          "description": "Open to candidates who pass the assessment with a good result."
+        }
+      ],
+
+      "assessment": {
+        "required": true,
+        "methods": [
+          "Assessment",
+          "Viva"
+        ],
+        "completionCriteria": [
+          "Pass the assessment",
+          "Pass the viva"
+        ],
+        "finalProject": null
+      },
+
+      "seo": {
+        "title": "Odoo ERP Corporate Training | Greenery Institute",
+        "description": "Learn Odoo ERP for retail management, inventory, accounting, HR and payroll.",
+        "keywords": [
+          "Odoo Training Bangladesh",
+          "Odoo ERP Course",
+          "Retail ERP Training",
+          "Odoo HR Payroll"
+        ]
+      },
+
+      "publication": {
+        "status": "published",
+        "isPublished": true,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    },
+
+    {
+      "id": "course_003",
+      "slug": "professional-footwear-design-product-development",
+
+      "basicInfo": {
+        "title": "Professional Footwear Design & Product Development",
+        "subtitle": "Practical Skills Development for the Footwear & Leather Goods Industry",
+        "categoryId": "cat_003",
+        "description": "A practical, industry-oriented training programme designed to introduce participants to the essential stages of footwear design and product development.",
+        "fullDescription": "The programme covers footwear industry fundamentals, product anatomy, material selection, design sketching, basic pattern development, digital footwear design concepts, manufacturing processes and quality assurance. Participants will develop foundational design outputs and complete a final footwear concept presentation. The depth of CAD/CAM and prototype work will depend on available software, equipment and trainer expertise.",
+        "level": "foundation_to_intermediate",
+        "tags": [
+          "Footwear Design",
+          "Product Development",
+          "CAD/CAM",
+          "Manufacturing",
+          "Quality Assurance",
+          "Leather Goods"
+        ],
+        "featured": true,
+        "isFlagship": false
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png",
+        "banner": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png",
+        "curriculumUrl": null,
+        "videoUrl": null,
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 6,
+          "unit": "days",
+          "display": "6 Days"
+        },
+        "totalLearningHours": null,
+        "classDuration": {
+          "value": 5,
+          "unit": "hours",
+          "display": "5 Hours per Day"
+        },
+        "trainingFormat": {
+          "type": "offline",
+          "modes": [
+            "offline"
+          ],
+          "description": "Instructor-led training with demonstrations and guided practical sessions"
+        },
+        "language": [
+          "Bangla",
+          "English"
+        ],
+        "prerequisites": [
+          "Basic literacy",
+          "No prior footwear design experience required"
+        ]
+      },
+
+      "audience": {
+        "description": "Designed for individuals interested in technical career development and the footwear and leather goods industry.",
+        "targetParticipants": [
+          "HSC and diploma graduates",
+          "University students and fresh graduates",
+          "Fashion, product and industrial design students",
+          "Job seekers interested in footwear and leather goods careers",
+          "Existing footwear-sector employees",
+          "Aspiring footwear entrepreneurs and business owners"
+        ]
+      },
+
+      "instructorAssignments": [],
+
+      "organizationIds": [
+        "org_gist"
+      ],
+
+      "curriculum": {
+        "displayType": "daily",
+        "units": [
+          {
+            "id": "footwear_unit_001",
+            "title": "Introduction to Footwear Industry & Product Anatomy",
+            "day": 1,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Examine domestic and export trends shaping Bangladesh's footwear and leather goods manufacturing sector.",
+              "Classify major footwear categories (athletic, formal, casual, safety) and target consumer segments.",
+              "Dissect full shoe anatomy across upper quarters, vamp, tongue, counter, insole, midsole, and outsole components.",
+              "Take accurate foot measurements and apply international sizing and last-fitting fundamentals.",
+              "Map the end-to-end commercial product development workflow from design brief to sample approval."
+            ],
+            "practicalOutput": "Footwear component identification and basic product analysis."
+          },
+          {
+            "id": "footwear_unit_002",
+            "title": "Footwear Materials, Colour & Technical Sketching",
+            "day": 2,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Inspect natural leather grades and finish treatments for upper and lining performance.",
+              "Compare synthetic PU/PVC alternatives for cost, durability, and export compliance.",
+              "Evaluate breathable mesh, canvas, and engineered knit textiles in modern footwear construction.",
+              "Analyze rubber and EVA sole compounds for cushioning, traction, abrasion resistance, and weight.",
+              "Match material performance characteristics to seasonal wear and target price brackets.",
+              "Apply colour theory, tonal blocking, and surface contrast principles to commercial silhouettes.",
+              "Conduct market trend scans to translate style inspiration into cohesive mood boards.",
+              "Practice proportion-accurate side-profile and perspective technical footwear sketching by hand."
+            ],
+            "practicalOutput": "Two original footwear design concepts with colour and material selections."
+          },
+          {
+            "id": "footwear_unit_003",
+            "title": "Footwear Pattern Making & Construction",
+            "day": 3,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Understand shoe last geometry and how mean form shells translate 3D shapes into 2D patterns.",
+              "Draft upper pattern pieces including allowances for folding, skiving, stitching, and lasting margins.",
+              "Verify pattern dimensions across grading increments and execute accurate manual cutting and marking.",
+              "Analyze how upper pattern accuracy governs fit comfort, seam strength, and assembly consistency."
+            ],
+            "practicalOutput": "Development of a basic footwear upper pattern."
+          },
+          {
+            "id": "footwear_unit_004",
+            "title": "Footwear CAD/CAM & Digital Product Design",
+            "day": 4,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Explore computer-aided design workflows used inside modern export footwear factories.",
+              "Navigate specialized footwear 2D CAD tools for digitizing hand-drawn pattern contours.",
+              "Refine digital pattern lines, seam allowances, and component nesting for material yield optimization.",
+              "Apply digital colourways and texture swatches rapidly for buyer sampling reviews.",
+              "Preview 3D footwear visualization workflows for early silhouette validation before physical sampling.",
+              "Assemble clear digital tech-pack drawings and specification sheets for production communication."
+            ],
+            "practicalOutput": "A basic digital footwear design using available software."
+          },
+          {
+            "id": "footwear_unit_005",
+            "title": "Manufacturing, Customization & Quality Assurance",
+            "day": 5,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Trace sequential factory floor departments from material inspection to finished packing lines.",
+              "Compare mechanical clicking dies and precision cutting practices across upper and lining parts.",
+              "Examine upper closing, reinforcement taping, and industrial stitching sequence standards.",
+              "Review toe/heel lasting, roughing, cementing, and sole attachment bonding controls.",
+              "Execute surface finishing, edge treatment, and small-batch product customization exercises.",
+              "Conduct systematic visual and structural defect inspections against export AQL checkpoints.",
+              "Apply workplace chemical/machine safety protocols alongside introductory costing and line-efficiency analysis."
+            ],
+            "practicalOutput": "Footwear customization exercise and basic product quality inspection."
+          },
+          {
+            "id": "footwear_unit_006",
+            "title": "Product Development Project, Portfolio & Career Preparation",
+            "day": 6,
+            "mode": "offline",
+            "duration": null,
+            "topics": [
+              "Consolidate concept sketches, material boards, pattern sheets, and digital renders into a professional design portfolio.",
+              "Explore factory career pathways, merchandising/PD roles, and boutique footwear entrepreneurship models.",
+              "Present individual footwear product development projects for technical jury critique and interview readiness coaching."
+            ],
+            "practicalOutput": "Individual footwear design project presentation with technical sketch, material selection and basic pattern or digital design."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Explain footwear categories, product anatomy and basic construction methods.",
+        "Identify common footwear materials and understand their basic applications.",
+        "Develop simple footwear design concepts through hand sketching.",
+        "Understand the fundamentals of footwear upper pattern development.",
+        "Describe the basic workflow of digital footwear design and CAD applications.",
+        "Explain key footwear manufacturing stages and basic quality checks.",
+        "Present a basic footwear design concept as a final practical project."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "Design & CAD",
+          "items": [
+            "Footwear-specific CAD software",
+            "2D Pattern Development Software",
+            "3D Footwear Visualisation Software"
+          ]
+        },
+        {
+          "category": "Materials",
+          "items": [
+            "Leather",
+            "Synthetic Materials",
+            "Textiles",
+            "Rubber",
+            "EVA"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Industry Knowledge",
+          "description": "Understand the footwear manufacturing industry."
+        },
+        {
+          "title": "Practical Design Skills",
+          "description": "Develop practical footwear design and product development skills."
+        },
+        {
+          "title": "Material & Manufacturing Knowledge",
+          "description": "Understand footwear materials, patterns and production processes."
+        },
+        {
+          "title": "CAD & Manufacturing Technology",
+          "description": "Build technical knowledge of footwear CAD and manufacturing technology."
+        },
+        {
+          "title": "Quality Assurance",
+          "description": "Identify footwear quality issues and production challenges."
+        },
+        {
+          "title": "Career Opportunities",
+          "description": "Explore career opportunities in footwear factories and related industries."
+        },
+        {
+          "title": "Entrepreneurship",
+          "description": "Explore entrepreneurship and footwear product development opportunities."
+        }
+      ],
+
+      "assessment": {
+        "required": true,
+        "methods": [
+          "Practical assignments",
+          "Final project evaluation",
+          "Project presentation"
+        ],
+        "completionCriteria": [],
+        "finalProject": "Individual footwear design project presentation."
+      },
+
+      "seo": {
+        "title": "Professional Footwear Design Course | Greenery Institute",
+        "description": "Learn footwear design, pattern development, CAD/CAM, manufacturing and quality assurance.",
+        "keywords": [
+          "Footwear Design Course Bangladesh",
+          "Footwear CAD CAM",
+          "Product Development Training",
+          "Footwear Manufacturing"
+        ]
+      },
+
+      "publication": {
+        "status": "draft",
+        "isPublished": false,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    },
+
+    {
+      "id": "course_004",
+      "slug": "solar-pv-system-design-engineering",
+
+      "basicInfo": {
+        "title": "Solar PV System Design & Engineering",
+        "subtitle": "Commercial Rooftop Sizing, PVsyst Simulation & Grid-Tied Compliance",
+        "categoryId": "cat_004",
+        "description": "An engineering-focused training programme covering rooftop and commercial Solar PV system design, irradiance modeling, PVsyst energy yield simulation, protection coordination, and SREDA net-metering submission.",
+        "fullDescription": "Designed for electrical engineers, project designers, and solar EPC teams, this modular programme walks through real commercial rooftop projects from site feasibility and AutoCAD string layout to inverter sizing, earthing protection, and bankable Bill of Quantities (BOQ) preparation.",
+        "level": "intermediate_to_advanced",
+        "tags": [
+          "Solar PV",
+          "PVsyst",
+          "Renewable Energy",
+          "Net Metering",
+          "System Design"
+        ],
+        "featured": true,
+        "isFlagship": true
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+        "banner": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+        "curriculumUrl": "/Course_Curriculum_Solar_Offline_Batch.pdf",
+        "videoUrl": "https://youtu.be/aF0rtG7b3XQ",
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 5,
+          "unit": "modules",
+          "display": "5 Modules"
+        },
+        "totalLearningHours": 20,
+        "classDuration": {
+          "value": 4,
+          "unit": "hours",
+          "display": "4 Hours per Module"
+        },
+        "trainingFormat": {
+          "type": "offline",
+          "modes": [
+            "offline"
+          ],
+          "description": "Offline Engineering Studio & Rooftop Lab"
+        },
+        "language": [
+          "English",
+          "Bangla"
+        ],
+        "prerequisites": [
+          "Basic electrical engineering fundamentals",
+          "Windows laptop for PVsyst and CAD exercises"
+        ]
+      },
+
+      "audience": {
+        "description": "Built for electrical engineers, renewable energy graduates, and commercial EPC design teams.",
+        "targetParticipants": [
+          "BSc and Diploma Electrical Engineers",
+          "Solar EPC Project Engineers",
+          "Industrial Facility & Utility Engineers",
+          "Renewable Energy Consultants"
+        ]
+      },
+
+      "instructorAssignments": [
+        {
+          "instructorId": "instructor_lutfar_rahman",
+          "role": "Lead Solar PV Design Engineer",
+          "order": 1
+        },
+        {
+          "instructorId": "instructor_mizanur_rahman",
+          "role": "Academic Advisor — Sustainable Energy",
+          "order": 2
+        }
+      ],
+
+      "organizationIds": [
+        "org_gist",
+        "org_gesl"
+      ],
+
+      "curriculum": {
+        "displayType": "module",
+        "units": [
+          {
+            "id": "solar_mod_001",
+            "moduleNumber": 1,
+            "title": "Solar Resource Assessment & Site Feasibility",
+            "description": "Evaluate industrial rooftop and ground-mount sites, analyze irradiance datasets, and identify structural or shading constraints prior to sizing.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Conduct physical site inspections including roof load-bearing capacity and azimuth orientation checks.",
+              "Interpret regional solar irradiance datasets and seasonal yield profiles across Bangladesh.",
+              "Run horizon and near-object shading analysis using sun-path diagrams to optimize array placement."
+            ],
+            "practicalOutput": "Completed site feasibility checklist and shading assessment sheet."
+          },
+          {
+            "id": "solar_mod_002",
+            "moduleNumber": 2,
+            "title": "PV Module Selection, Inverter Sizing & String Design",
+            "description": "Match high-efficiency monocrystalline PV modules with commercial string inverters while observing open-circuit voltage and MPPT operating limits.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Compare bifacial, TOPCon, and monocrystalline PV module datasheets under real temperature coefficients.",
+              "Calculate minimum and maximum modules per string against inverter DC input voltage ceilings.",
+              "Optimize DC-to-AC overloading ratios for commercial rooftop tariff schedules.",
+              "Design balanced MPPT string allocations across split roof orientations.",
+              "Specify DC combiner boxes, MC4 termination practices, and surge protection devices (Type 1+2 SPD).",
+              "Select single-phase, three-phase, and central inverters for grid-tied and hybrid industrial plants."
+            ],
+            "practicalOutput": "Verified string sizing calculation table and DC electrical schematic."
+          },
+          {
+            "id": "solar_mod_003",
+            "moduleNumber": 3,
+            "title": "3D Array Layout & Energy Yield Modeling in PVsyst",
+            "description": "Construct full 3D commercial shading scenes in PVsyst, configure system losses, and generate bankable annual generation reports.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Import satellite weather files and construct accurate 3D rooftop models with parapet walls and HVAC obstructions.",
+              "Configure electrical module layouts, thermal loss parameters, soiling assumptions, and AC wiring drops.",
+              "Run hourly annual energy yield simulations and interpret Performance Ratio (PR) diagnostics.",
+              "Export client-ready PVsyst engineering simulation reports for factory management and lender review."
+            ],
+            "practicalOutput": "Complete PVsyst 3D shading model and annual yield simulation PDF report."
+          },
+          {
+            "id": "solar_mod_004",
+            "moduleNumber": 4,
+            "title": "AC Protection, Earthing, Single-Line Diagrams & Net Metering",
+            "description": "Design compliant AC interconnection panels, lightning protection systems, single-line diagrams (SLDs), and utility net-metering documentation.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Size AC cable cross-sections against ampacity and permissible voltage-drop thresholds.",
+              "Select MCCBs, ACBs, and residual-current protection devices for three-phase utility synchronization.",
+              "Design separate DC equipment earthing, AC protective earth, and lightning arrester grid networks.",
+              "Draft standardized Single-Line Diagrams (SLDs) following IEEE and IEC symbol conventions.",
+              "Verify anti-islanding protection and reverse-power zero-export controller logic.",
+              "Assemble complete SREDA and DISCO net-metering technical application dossiers.",
+              "Audit commissioning test checklists covering open-circuit voltage, insulation resistance, and polarity checks."
+            ],
+            "practicalOutput": "Grid-tied Single-Line Diagram (SLD) and net-metering submission package."
+          },
+          {
+            "id": "solar_mod_005",
+            "moduleNumber": 5,
+            "title": "BOQ Costing, Financial Feasibility & Plant Design Review",
+            "description": "Prepare accurate Bills of Quantities (BOQ), calculate commercial payback periods, and defend a full rooftop plant design.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Compile a detailed Bill of Quantities covering mounting structures, balance-of-system hardware, and installation labor.",
+              "Model CAPEX, O&M expenses, Levelized Cost of Energy (LCOE), and industrial electricity tariff payback.",
+              "Present a complete 100 kWp+ commercial rooftop design package for technical panel review."
+            ],
+            "practicalOutput": "Bankable BOQ spreadsheet and financial payback proposal."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Evaluate rooftop and industrial sites for solar irradiance availability, structural readiness, and shading losses.",
+        "Calculate temperature-corrected string sizing, DC/AC ratios, and commercial inverter configurations.",
+        "Build 3D shading models and generate bankable Performance Ratio reports using PVsyst.",
+        "Draft compliant Single-Line Diagrams (SLDs), earthing layouts, and Bangladesh net-metering application packages.",
+        "Compile engineering Bills of Quantities (BOQ) and financial payback models for commercial PV tenders."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "Simulation & CAD",
+          "items": [
+            "PVsyst",
+            "AutoCAD Electrical",
+            "Google Earth Pro",
+            "HelioScope Concepts"
+          ]
+        },
+        {
+          "category": "Hardware Standards",
+          "items": [
+            "LESSO Solar PV Modules",
+            "Commercial String & Hybrid Inverters",
+            "IEC 62446 Commissioning Standards"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Engineering Portfolio Output",
+          "description": "Graduate with a complete commercial rooftop design, PVsyst report, SLD, and BOQ."
+        },
+        {
+          "title": "Industry Standards Alignment",
+          "description": "Trained around real LESSO Solar and DISCO net-metering guidelines used in Bangladesh."
+        },
+        {
+          "title": "Direct EPC Placement Support",
+          "description": "Priority referral to clean-energy EPC firms and GESL partner employers."
+        }
+      ],
+
+      "assessment": {
+        "required": true,
+        "methods": [
+          "PVsyst simulation evaluation",
+          "SLD & BOQ technical defense"
+        ],
+        "completionCriteria": [
+          "Submit verified PVsyst and SLD design files",
+          "Pass final technical design review"
+        ],
+        "finalProject": "End-to-end 150 kWp commercial factory rooftop PV engineering package."
+      },
+
+      "seo": {
+        "title": "Solar PV System Design & Engineering | Greenery Institute",
+        "description": "Master commercial Solar PV sizing, PVsyst 3D shading simulation, SLD drafting, and net-metering compliance.",
+        "keywords": [
+          "Solar PV Design Bangladesh",
+          "PVsyst Training Dhaka",
+          "Solar Engineering Course"
+        ]
+      },
+
+      "publication": {
+        "status": "published",
+        "isPublished": true,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    },
+
+    {
+      "id": "course_005",
+      "slug": "industrial-plc-scada-automation",
+
+      "basicInfo": {
+        "title": "Industrial PLC & SCADA Automation",
+        "subtitle": "Modular Ladder Logic Programming, HMI Interfacing & Factory Control Panels",
+        "categoryId": "cat_005",
+        "description": "A modular practical training programme introducing industrial electrical engineers and technicians to Programmable Logic Controllers (PLCs), ladder logic programming, HMI operator screens, and SCADA supervisory monitoring.",
+        "fullDescription": "Manufacturing plants across textiles, pharmaceuticals, utilities, and food processing rely on automated PLC control loops. Participants build and debug discrete and analog control circuits step by step, progressing from wiring I/O relays to configuring SCADA alarms and industrial motor drives.",
+        "level": "foundation_to_intermediate",
+        "tags": [
+          "PLC Programming",
+          "SCADA",
+          "Industrial Automation",
+          "HMI",
+          "VFD Drives"
+        ],
+        "featured": false,
+        "isFlagship": false
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+        "banner": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+        "curriculumUrl": "/Course_Curriculum_Solar_Online_Batch.pdf",
+        "videoUrl": null,
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 4,
+          "unit": "modules",
+          "display": "4 Modules"
+        },
+        "totalLearningHours": 16,
+        "classDuration": {
+          "value": 4,
+          "unit": "hours",
+          "display": "4 Hours per Module"
+        },
+        "trainingFormat": {
+          "type": "hybrid",
+          "modes": [
+            "online",
+            "offline"
+          ],
+          "description": "2 Modules Online Simulation + 2 Modules Hardware Panel Lab"
+        },
+        "language": [
+          "Bangla",
+          "English"
+        ],
+        "prerequisites": [
+          "Basic AC/DC electrical circuit knowledge"
+        ]
+      },
+
+      "audience": {
+        "description": "Ideal for plant maintenance engineers, diploma/BSc electrical graduates, and automation technicians.",
+        "targetParticipants": [
+          "Factory Electrical & Maintenance Engineers",
+          "Diploma & BSc EEE Graduates",
+          "Instrumentation & Control Technicians",
+          "Industrial Panel Builders"
+        ]
+      },
+
+      "instructorAssignments": [
+        {
+          "instructorId": "instructor_nahidul_islam",
+          "role": "Lead Automation & PLC Trainer",
+          "order": 1
+        }
+      ],
+
+      "organizationIds": [
+        "org_gist"
+      ],
+
+      "curriculum": {
+        "displayType": "module",
+        "units": [
+          {
+            "id": "plc_mod_001",
+            "moduleNumber": 1,
+            "title": "PLC Hardware Architecture & Digital I/O Wiring",
+            "description": "Examine industrial PLC scan cycles, sinking/sourcing I/O configurations, relay interlocking, and safe control-cabinet wiring practices.",
+            "mode": "online",
+            "duration": "4 Hours",
+            "activities": [
+              "Inspect PLC CPU modules, power supplies, digital input cards, and relay/transistor output stages.",
+              "Compare NPN (sinking) vs. PNP (sourcing) proximity sensor and limit switch wiring topologies.",
+              "Map physical push-buttons, emergency stops, and magnetic contactors to PLC memory addresses.",
+              "Simulate hardwired DOL and star-delta motor interlocking before migrating logic into software."
+            ],
+            "practicalOutput": "Complete PLC I/O addressing map and control panel wiring schematic."
+          },
+          {
+            "id": "plc_mod_002",
+            "moduleNumber": 2,
+            "title": "Ladder Logic Programming, Timers & Counters",
+            "description": "Develop structured ladder logic routines using latching coils, industrial timers, batch counters, and sequential fault flags.",
+            "mode": "online",
+            "duration": "4 Hours",
+            "activities": [
+              "Write normally-open, normally-closed, latching, and edge-triggered ladder rungs for conveyor automation.",
+              "Implement ON-delay, OFF-delay, retentive timers, and up/down production counters with reset interlocks."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "plc_mod_003",
+            "moduleNumber": 3,
+            "title": "Analog Scaling, VFD Motor Control & PID Basics",
+            "description": "Interface 4–20 mA industrial transducers and Variable Frequency Drives (VFDs) with PLC analog blocks.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Wire 0–10 V and 4–20 mA temperature, pressure, and level transmitters to PLC analog input channels.",
+              "Scale raw ADC integer counts into physical engineering units inside PLC function blocks.",
+              "Configure Variable Frequency Drive (VFD) acceleration ramps, frequency setpoints, and PLC run interlocks.",
+              "Configure Modbus RTU (RS-485) register reads and writes between a PLC and a motor drive.",
+              "Observe closed-loop PID process stability on a laboratory water-level/pressure rig."
+            ],
+            "practicalOutput": "Working PLC-to-VFD speed control bench exercise over analog and Modbus links."
+          },
+          {
+            "id": "plc_mod_004",
+            "moduleNumber": 4,
+            "title": "HMI Screen Design & SCADA Supervisory Monitoring",
+            "description": "Build multi-screen HMI operator panels, alarm banners, historical trend charts, and SCADA plant mimic dashboards.",
+            "mode": "offline",
+            "duration": "4 Hours",
+            "activities": [
+              "Bind HMI push-buttons, numeric indicators, and motor status icons to live PLC memory tags.",
+              "Configure priority alarm logs, operator acknowledgement workflows, and role-based HMI screens.",
+              "Deploy a desktop SCADA mimic dashboard tracking live process variables and historical trend curves."
+            ],
+            "practicalOutput": "Integrated PLC + HMI + SCADA automated pumping station prototype."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Wire industrial PLC digital/analog inputs, sensors, relays, and motor contactors safely.",
+        "Program and debug ladder logic routines incorporating timers, counters, and sequential state machines.",
+        "Scale 4–20 mA industrial sensor signals and integrate Variable Frequency Drives over analog and Modbus RTU links.",
+        "Design operator-friendly HMI screens and SCADA monitoring dashboards with live alarm and trend logging."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "PLC & SCADA Software",
+          "items": [
+            "Ladder Logic Programming Suites",
+            "HMI Screen Designer",
+            "SCADA Runtime Monitoring"
+          ]
+        },
+        {
+          "category": "Field Hardware",
+          "items": [
+            "Industrial PLCs & Expansion I/O",
+            "Variable Frequency Drives (VFDs)",
+            "RS-485 / Modbus RTU Instrumentation"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Hands-On Control Cabinet Practice",
+          "description": "Program and test live PLC benches, VFDs, and industrial sensors in laboratory sessions."
+        },
+        {
+          "title": "Factory Readiness",
+          "description": "Directly aligned with maintenance and commissioning tasks in textile, pharma, and utility plants."
+        }
+      ],
+
+      "assessment": {
+        "required": true,
+        "methods": [
+          "Live ladder debugging test",
+          "HMI-PLC integration lab check"
+        ],
+        "completionCriteria": [],
+        "finalProject": "Automated multi-motor process control sequence with HMI alarm dashboard."
+      },
+
+      "seo": {
+        "title": "Industrial PLC & SCADA Automation | Greenery Institute",
+        "description": "Hands-on modular training in PLC ladder logic, VFD motor control, HMI screens, and SCADA monitoring.",
+        "keywords": [
+          "PLC Training Bangladesh",
+          "SCADA Automation Course",
+          "Industrial Automation Dhaka"
+        ]
+      },
+
+      "publication": {
+        "status": "published",
+        "isPublished": true,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    },
+
+    {
+      "id": "course_006",
+      "slug": "ev-charging-site-commissioning-workshop",
+
+      "basicInfo": {
+        "title": "EV Charging Infrastructure & Site Commissioning Intensive",
+        "subtitle": "Hourly Field Workshop on AC Level 2, DC Fast Chargers & Electrical Safety",
+        "categoryId": "cat_004",
+        "description": "An intensive, hour-by-hour technical workshop covering EV charging station topologies, CCS2/GB-T connector standards, transformer load assessment, RCD/earthing safety, and live EV charger commissioning.",
+        "fullDescription": "Built in collaboration with electric mobility operators in Bangladesh, this concentrated two-day technical workshop breaks every engineering task down into focused hourly lab and site sessions covering AC wallboxes, DC fast chargers, OCPP backend onboarding, and live vehicle charging tests.",
+        "level": "intermediate_to_advanced",
+        "tags": [
+          "EV Charging",
+          "E-Mobility",
+          "DC Fast Charger",
+          "Commissioning",
+          "OCPP"
+        ],
+        "featured": true,
+        "isFlagship": false
+      },
+
+      "media": {
+        "thumbnail": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png",
+        "banner": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png",
+        "curriculumUrl": "/Course_Curriculum_Solar_Offline_Batch.pdf",
+        "videoUrl": "https://www.youtube.com/shorts/aF0rtG7b3XQ",
+        "gallery": []
+      },
+
+      "courseDetails": {
+        "duration": {
+          "value": 2,
+          "unit": "days",
+          "display": "2 Days (7 Hours)"
+        },
+        "totalLearningHours": 7,
+        "classDuration": {
+          "value": 3.5,
+          "unit": "hours",
+          "display": "Hourly Workshop Slots"
+        },
+        "trainingFormat": {
+          "type": "offline",
+          "modes": [
+            "offline"
+          ],
+          "description": "Intensive Field & Lab Commissioning Workshop"
+        },
+        "language": [
+          "English",
+          "Bangla"
+        ],
+        "prerequisites": [
+          "Electrical engineering diploma or degree (or active field technician experience)"
+        ]
+      },
+
+      "audience": {
+        "description": "Tailored for automotive service engineers, commercial real-estate facility teams, and EPC commissioning technicians.",
+        "targetParticipants": [
+          "EV Dealership & Service Engineers",
+          "Electrical Contractors & Site Technicians",
+          "Commercial Building Facility Managers",
+          "Clean-Energy EPC Teams"
+        ]
+      },
+
+      "instructorAssignments": [
+        {
+          "instructorId": "instructor_asrafuzzaman_russel",
+          "role": "Industry Lead — E-Mobility Operations",
+          "order": 1
+        },
+        {
+          "instructorId": "instructor_tanvir_imteaz",
+          "role": "Technical Commissioning Specialist",
+          "order": 2
+        }
+      ],
+
+      "organizationIds": [
+        "org_gist",
+        "org_gesl"
+      ],
+
+      "curriculum": {
+        "displayType": "hourly",
+        "units": [
+          {
+            "id": "ev_hr_001",
+            "day": 1,
+            "hour": 1,
+            "timeSlot": "09:00 AM – 10:00 AM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "EV Charging Topologies & Connector Standards",
+            "activities": [
+              "Compare AC Mode 2/Mode 3 wallboxes (7–22 kW) vs. DC Mode 4 fast chargers (30–180 kW) across commercial use cases.",
+              "Inspect CCS Type 2, GB/T, and Type 2 AC connector pinouts including Control Pilot (CP) and Proximity Pilot (PP) signaling.",
+              "Review EV charging deployment roadmaps and utility connection categories across Bangladesh."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "ev_hr_002",
+            "day": 1,
+            "hour": 2,
+            "timeSlot": "10:15 AM – 11:15 AM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "Site Load Assessment & Feeder Cable Sizing",
+            "activities": [
+              "Audit commercial transformer headroom, harmonic distortion limits, and dynamic load-balancing requirements.",
+              "Calculate armoured three-phase feeder cable sizes and voltage drop limits for basement and highway EV bays."
+            ],
+            "practicalOutput": "Site feeder sizing worksheet for a 60 kW DC fast charging bay."
+          },
+          {
+            "id": "ev_hr_003",
+            "day": 1,
+            "hour": 3,
+            "timeSlot": "11:30 AM – 12:30 PM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "Earthing, Type B RCD Protection & Civil Mounting",
+            "activities": [
+              "Differentiate Type A, Type A + 6 mA DC, and Type B RCD fault-protection requirements for EVSE circuits.",
+              "Specify dedicated earthing pit resistance targets (< 1 ohm), surge arresters, and wheel-stopper bollard clearances.",
+              "Verify IP54/IP65 outdoor enclosure ventilation, drainage, and emergency shut-off placement.",
+              "Inspect incoming utility termination glands and phase-sequence verification steps."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "ev_hr_004",
+            "day": 1,
+            "hour": 4,
+            "timeSlot": "02:00 PM – 03:00 PM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "AC Wallbox Installation & Protection Testing",
+            "activities": [
+              "Mount a commercial 22 kW three-phase AC charger and torque AC power and PE terminals to manufacturer spec.",
+              "Test insulation resistance (Megger) and earth continuity prior to energizing the feeder breaker.",
+              "Run EVSE analyzer handshake tests verifying Control Pilot PWM duty cycles and current limits.",
+              "Simulate earth-fault and emergency-stop trip response times using calibrated EVSE test equipment.",
+              "Complete a factory-standard AC EVSE pre-energization safety sign-off sheet."
+            ],
+            "practicalOutput": "Commissioned 22 kW AC EVSE safety test log."
+          },
+          {
+            "id": "ev_hr_005",
+            "day": 2,
+            "hour": 1,
+            "timeSlot": "09:00 AM – 10:00 AM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "DC Fast Charger Internal Architecture & Power Modules",
+            "activities": [
+              "Inspect DC fast charger rectifier power stacks, DC bus pre-charge circuits, and liquid/air thermal cooling paths.",
+              "Trace PLC-to-Vehicle BMS CAN communication sequences during DC fast-charge handshake."
+            ],
+            "practicalOutput": null
+          },
+          {
+            "id": "ev_hr_006",
+            "day": 2,
+            "hour": 2,
+            "timeSlot": "10:15 AM – 11:15 AM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "OCPP 1.6J/2.0.1 Network Configuration & Billing Onboarding",
+            "activities": [
+              "Configure Ethernet and 4G LTE APN telemetry settings on charger controllers.",
+              "Connect the charger to a Central Management System (CSMS) over OCPP WebSocket URLs and verify heartbeat packets.",
+              "Test RFID card authorization, remote start/stop commands, and kWh meter telemetry accuracy."
+            ],
+            "practicalOutput": "Charger connected to live OCPP test backend with verified session logs."
+          },
+          {
+            "id": "ev_hr_007",
+            "day": 2,
+            "hour": 3,
+            "timeSlot": "11:30 AM – 12:30 PM",
+            "mode": "offline",
+            "duration": "1 Hour",
+            "title": "Live Vehicle Charging Verification & Handover Inspection",
+            "activities": [
+              "Execute a live charging session on an electric vehicle while monitoring real-time voltage, current, and thermal curves.",
+              "Diagnose common connector lock errors, ground-fault alarms, and BMS timeout codes.",
+              "Simulate grid brownout recovery and safe shutdown restart behavior.",
+              "Compile a final client handover dossier with warranty, O&M schedule, and emergency procedures."
+            ],
+            "practicalOutput": "Signed EV charging station commissioning & handover report."
+          }
+        ]
+      },
+
+      "learningOutcomes": [
+        "Differentiate AC Level 2 and DC Fast Charging standards, connector pinouts, and Control Pilot signaling.",
+        "Calculate site electrical load capacity, feeder sizing, Type B RCD protection, and earthing requirements.",
+        "Execute pre-energization testing, AC/DC charger installation, and OCPP network onboarding.",
+        "Commission live EV charging stations safely and diagnose common field hardware or communication faults."
+      ],
+
+      "toolsAndTechnologies": [
+        {
+          "category": "EVSE Hardware & Standards",
+          "items": [
+            "BYD & Commercial AC/DC EV Chargers",
+            "CCS2 & GB/T Fast-Charge Protocols",
+            "IEC 61851 & Type B RCD Protection"
+          ]
+        },
+        {
+          "category": "Diagnostics & Networking",
+          "items": [
+            "EVSE Handshake Test Analyzers",
+            "OCPP 1.6J / 2.0.1 Telemetry"
+          ]
+        }
+      ],
+
+      "benefits": [
+        {
+          "title": "Live Hardware Commissioning",
+          "description": "Hands-on testing on operational AC and DC EV chargers used in commercial fleets."
+        },
+        {
+          "title": "E-Mobility Employer Network",
+          "description": "Direct exposure to EV deployment teams across dealerships, highways, and commercial hubs."
+        }
+      ],
+
+      "assessment": {
+        "required": true,
+        "methods": [
+          "Field commissioning checklist sign-off",
+          "OCPP & fault diagnostic check"
+        ],
+        "completionCriteria": [
+          "Complete all 7 hourly practical slots",
+          "Pass live charger commissioning inspection"
+        ],
+        "finalProject": "Complete EV charging bay pre-commissioning and handover inspection."
+      },
+
+      "seo": {
+        "title": "EV Charging Infrastructure & Site Commissioning | Greenery Institute",
+        "description": "Intensive hourly hands-on training in AC/DC EV charger installation, Type B RCD protection, OCPP setup, and live commissioning.",
+        "keywords": [
+          "EV Charger Training Bangladesh",
+          "BYD EV Charging Course",
+          "DC Fast Charger Commissioning"
+        ]
+      },
+
+      "publication": {
+        "status": "published",
+        "isPublished": true,
+        "publishedAt": null,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    }
+  ],
+
+  "instructors": [
+    {
+      "id": "instructor_mustafa_hasan",
+      "slug": "mustafa-hasan",
+      "name": "Dr. Mustafa Hasan",
+      "designation": "Business Development Consultant",
+      "organization": "China Electronics Technology Group",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972932/mustafa_rkqhnx.png",
+      "shortBio": "Advises enterprises on applied AI systems, industrial IoT workflows, and technology commercialization."
+    },
+    {
+      "id": "instructor_md_akhtaruzzaman",
+      "slug": "md-akhtaruzzaman",
+      "name": "Dr. Md. Akhtaruzzaman",
+      "designation": "Associate Professor & Head",
+      "organization": "Daffodil International University",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972754/akhter_q9diub.jpg",
+      "shortBio": "Academic leader specializing in intelligent automation, data-driven engineering research, and technical education."
+    },
+    {
+      "id": "instructor_kaushik_ahmed_apu",
+      "slug": "kaushik-ahmed-apu",
+      "name": "Kaushik Ahmed Apu",
+      "designation": "Odoo Functional Consultant",
+      "organization": "Softsync ERP",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972749/lutfar_sblpnz.png",
+      "shortBio": "Leads end-to-end Odoo retail, CRM, procurement, inventory, and accounting implementations for commercial enterprises."
+    },
+    {
+      "id": "instructor_ridwanur_rahman_rifat",
+      "slug": "ridwanur-rahman-rifat",
+      "name": "Ridwanur Rahman Rifat",
+      "designation": "Odoo Trainer & Developer",
+      "organization": "Softsync ERP",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972741/tanvir_bewiy6.png",
+      "shortBio": "Specializes in Odoo module customization, Point of Sale (POS) rollout, and retail workflow automation."
+    },
+    {
+      "id": "instructor_aqil_mahmud",
+      "slug": "aqil-mahmud",
+      "name": "Aqil Mahmud",
+      "designation": "Techno-Functional Expert",
+      "organization": "Softsync ERP",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972735/nahid_onui3j.jpg",
+      "shortBio": "Advises corporate HR and finance teams on salary structures, attendance integration, and payroll accounting journals."
+    },
+    {
+      "id": "instructor_lutfar_rahman",
+      "slug": "lutfar-rahman",
+      "name": "Lutfar Rahman",
+      "designation": "Solar PV Design Engineer",
+      "organization": "Greenery Energy Solution Ltd",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972749/lutfar_sblpnz.png",
+      "shortBio": "Designs commercial and industrial grid-tied rooftop Solar PV plants, PVsyst models, and net-metering packages."
+    },
+    {
+      "id": "instructor_mizanur_rahman",
+      "slug": "m-mizanur-rahman",
+      "name": "Dr. M Mizanur Rahman",
+      "designation": "Professor & Sustainable Energy Advisor",
+      "organization": "Rajshahi University",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972942/mizanur_xz9yep.png",
+      "shortBio": "Researches sustainable energy systems, resource engineering, and renewable grid integration."
+    },
+    {
+      "id": "instructor_nahidul_islam",
+      "slug": "md-nahidul-islam-rabbi-sheikh",
+      "name": "Md. Nahidul Islam Rabbi Sheikh",
+      "designation": "Technical Trainer & Electrical Specialist",
+      "organization": "Greenery Institute of Science & Technology",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972735/nahid_onui3j.jpg",
+      "shortBio": "Trains engineers on industrial PLC automation, VFD motor drives, control cabinets, and SCADA monitoring."
+    },
+    {
+      "id": "instructor_asrafuzzaman_russel",
+      "slug": "asrafuzzaman-russel",
+      "name": "Asrafuzzaman Russel",
+      "designation": "Advisory Board & Chief Operating Officer",
+      "organization": "Noor Autos Limited — BYD Bangladesh",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972864/ashraf_aor9ee.jpg",
+      "shortBio": "Leads BYD electric vehicle operations and nationwide EV charging infrastructure deployment across Bangladesh."
+    },
+    {
+      "id": "instructor_tanvir_imteaz",
+      "slug": "tanvir-imteaz",
+      "name": "Tanvir Imteaz",
+      "designation": "Manager, Technical & Sales",
+      "organization": "Greenery Energy Solution Ltd",
+      "profileImage": "https://res.cloudinary.com/rpl43irf/image/upload/v1784972741/tanvir_bewiy6.png",
+      "shortBio": "Leads technical engineering assessments and commercial commissioning across solar and EV infrastructure projects."
+    }
+  ],
+
+  "organizations": [
+    {
+      "id": "org_gist",
+      "name": "Greenery Institute of Science & Technology",
+      "shortName": "GIST",
+      "logo": null
+    },
+    {
+      "id": "org_softsync_erp",
+      "name": "Softsync ERP",
+      "shortName": "Softsync ERP",
+      "logo": null
+    },
+    {
+      "id": "org_gesl",
+      "name": "Greenery Energy Solution Ltd",
+      "shortName": "GESL",
+      "logo": null
+    }
+  ],
+
+  "courseBatches": [
+    {
+      "id": "batch_001",
+      "courseId": "course_001",
+      "name": "November 2026 Batch",
+      "status": "upcoming",
+
+      "registration": {
+        "status": "open",
+        "startsAt": null,
+        "endsAt": null,
+        "deadline": null
+      },
+
+      "pricing": {
+        "amount": 3000,
+        "currency": "BDT",
+        "status": "confirmed"
+      },
+
+      "schedule": {
+        "startsAt": "2026-11-30",
+        "endsAt": null,
+        "daysOfWeek": [],
+        "startTime": "20:00",
+        "endTime": "22:00",
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "hybrid",
+        "address": null,
+        "city": null,
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": null,
+        "maximum": 20,
+        "enrolled": 0,
+        "status": "confirmed"
+      }
+    },
+
+    {
+      "id": "batch_002",
+      "courseId": "course_002",
+      "name": "January 2027 Batch",
+      "status": "upcoming",
+
+      "registration": {
+        "status": "open",
+        "startsAt": "2026-12-14",
+        "endsAt": null,
+        "deadline": null
+      },
+
+      "pricing": {
+        "amount": null,
+        "currency": "BDT",
+        "status": "not_provided"
+      },
+
+      "schedule": {
+        "startsAt": "2027-01-01",
+        "endsAt": null,
+        "daysOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "startTime": "19:00",
+        "endTime": "21:00",
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "offline",
+        "address": "House-87, Road-13, Sector 10, Uttara",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": null,
+        "maximum": null,
+        "enrolled": 0,
+        "status": "not_provided"
+      }
+    },
+
+    {
+      "id": "batch_003",
+      "courseId": "course_003",
+      "name": "Upcoming Batch",
+      "status": "unannounced",
+
+      "registration": {
+        "status": "not_open",
+        "startsAt": null,
+        "endsAt": null,
+        "deadline": null
+      },
+
+      "pricing": {
+        "amount": null,
+        "currency": "BDT",
+        "status": "pending"
+      },
+
+      "schedule": {
+        "startsAt": null,
+        "endsAt": null,
+        "daysOfWeek": [],
+        "startTime": null,
+        "endTime": null,
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "offline",
+        "address": null,
+        "city": null,
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": 15,
+        "maximum": 20,
+        "enrolled": 0,
+        "status": "proposed"
+      }
+    },
+
+    {
+      "id": "batch_004",
+      "courseId": "course_004",
+      "name": "December 2026 Engineering Batch",
+      "status": "upcoming",
+
+      "registration": {
+        "status": "open",
+        "startsAt": "2026-11-20",
+        "endsAt": null,
+        "deadline": "2026-12-10"
+      },
+
+      "pricing": {
+        "amount": 6500,
+        "currency": "BDT",
+        "status": "confirmed"
+      },
+
+      "schedule": {
+        "startsAt": "2026-12-18",
+        "endsAt": null,
+        "daysOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "offline",
+        "address": "House-87, Road-13, Sector 10, Uttara",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": null,
+        "maximum": 25,
+        "enrolled": 7,
+        "status": "confirmed"
+      }
+    },
+
+    {
+      "id": "batch_005",
+      "courseId": "course_005",
+      "name": "January 2027 Automation Batch",
+      "status": "upcoming",
+
+      "registration": {
+        "status": "upcoming",
+        "startsAt": "2026-12-26",
+        "endsAt": null,
+        "deadline": null
+      },
+
+      "pricing": {
+        "amount": 5500,
+        "currency": "BDT",
+        "status": "confirmed"
+      },
+
+      "schedule": {
+        "startsAt": "2027-01-15",
+        "endsAt": null,
+        "daysOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "startTime": "14:00",
+        "endTime": "18:00",
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "hybrid",
+        "address": "Uttara Campus & Gazipur Lab",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": 10,
+        "maximum": 18,
+        "enrolled": 0,
+        "status": "confirmed"
+      }
+    },
+
+    {
+      "id": "batch_006",
+      "courseId": "course_006",
+      "name": "Winter 2026 EV Commissioning Batch",
+      "status": "upcoming",
+
+      "registration": {
+        "status": "open",
+        "startsAt": "2026-12-01",
+        "endsAt": null,
+        "deadline": "2026-12-22"
+      },
+
+      "pricing": {
+        "amount": 4500,
+        "currency": "BDT",
+        "status": "confirmed"
+      },
+
+      "schedule": {
+        "startsAt": "2026-12-26",
+        "endsAt": "2026-12-27",
+        "daysOfWeek": [
+          "Saturday",
+          "Sunday"
+        ],
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "timezone": "Asia/Dhaka"
+      },
+
+      "location": {
+        "type": "offline",
+        "address": "GESL Industrial Facility, Gazipur",
+        "city": "Gazipur",
+        "country": "Bangladesh"
+      },
+
+      "capacity": {
+        "minimum": null,
+        "maximum": 16,
+        "enrolled": 4,
+        "status": "confirmed"
+      }
+    }
+  ]
+}

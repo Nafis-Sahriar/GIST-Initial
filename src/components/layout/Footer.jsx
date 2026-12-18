@@ -44,7 +44,7 @@ export default function Footer() {
             <ul className="space-y-3.5">
               <li>
                 <Link href="/flagship-program" className="text-sm text-brand-charcoal/75 hover:text-brand-forest transition-colors">
-                  14-Day Flagship Program
+                  Flagship Programs
                 </Link>
               </li>
               <li>
@@ -74,7 +74,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/our-strength#infrastructure" className="text-sm text-brand-charcoal/75 hover:text-brand-forest transition-colors">
+                <Link href="/infrastructure" className="text-sm text-brand-charcoal/75 hover:text-brand-forest transition-colors">
                   Campus Infrastructure
                 </Link>
               </li>
