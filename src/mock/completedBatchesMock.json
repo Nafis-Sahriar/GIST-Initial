@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "slug": "solar-pv-ev-charging-batch-01",
+    "batch_name": "Solar PV & EV Charging — Batch 01",
+    "course_type": "14-Day Flagship Program",
+    "course_slug": "solar-pv-ev-charging",
+    "format": "Offline",
+    "start_date": "2026-04-12",
+    "end_date": "2026-04-25",
+    "location": "Uttara Campus, Dhaka",
+    "total_graduates": 28,
+    "title_image_url": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+    "summary": "Inaugural 14-day intensive cohort covering rooftop Solar PV sizing, PVsyst simulation, inverter commissioning, and hands-on BYD EV charger installation at our Dhaka and Gazipur training facilities.",
+    "gallery_images": [
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972679/sanjid_aceo9e.jpg",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972864/ashraf_aor9ee.jpg"
+    ],
+    "is_featured": true
+  },
+  {
+    "id": 2,
+    "slug": "solar-pv-ev-charging-batch-02",
+    "batch_name": "Solar PV & EV Charging — Batch 02 (Online)",
+    "course_type": "14-Day Flagship Program",
+    "course_slug": "solar-pv-ev-charging",
+    "format": "Online",
+    "start_date": "2026-05-15",
+    "end_date": "2026-06-02",
+    "location": null,
+    "total_graduates": null,
+    "title_image_url": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+    "summary": "Live instructor-led online cohort for working engineers across Bangladesh, focusing on grid-tied PV system design, net-metering compliance, and EV charging infrastructure planning.",
+    "gallery_images": [
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972900/zibon_gd4vx7.jpg",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972749/lutfar_sblpnz.png"
+    ],
+    "is_featured": true
+  },
+  {
+    "id": 3,
+    "slug": "solar-pv-design-engineering-batch-01",
+    "batch_name": "Solar PV Design & PVsyst Engineering — Batch 01",
+    "course_type": "Solar PV Design & Engineering",
+    "course_slug": "solar-pv-design-engineering",
+    "format": "Hybrid",
+    "start_date": "2026-06-10",
+    "end_date": "2026-06-24",
+    "location": "DIU Ashulia Smart City, Dhaka",
+    "total_graduates": 24,
+    "title_image_url": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+    "summary": "Specialized engineering cohort dedicated to commercial rooftop array layout, 3D shading analysis, BOQ preparation, and industrial energy yield reporting in PVsyst.",
+    "gallery_images": [],
+    "is_featured": true
+  },
+  {
+    "id": 4,
+    "slug": "ev-charging-infrastructure-batch-01",
+    "batch_name": "EV Charging Infrastructure & Commissioning — Batch 01",
+    "course_type": "EV Charging Infrastructure",
+    "course_slug": "ev-charging-infrastructure",
+    "format": "Offline",
+    "start_date": "2026-07-05",
+    "end_date": null,
+    "location": "GESL Industrial Facility, Gazipur",
+    "total_graduates": 20,
+    "title_image_url": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+    "summary": "Practical field training covering AC Level 2 and DC Fast Charger commissioning, CCS/GB-T connector standards, earthing protection, and fleet charging load management.",
+    "gallery_images": [
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784973016/expo-smart-cities_nogjwb.png",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972754/akhter_q9diub.jpg"
+    ],
+    "is_featured": true
+  },
+  {
+    "id": 5,
+    "slug": "solar-pv-design-engineering-batch-02",
+    "batch_name": "Industrial Solar O&M & Commissioning — Batch 02",
+    "course_type": "Solar PV Design & Engineering",
+    "course_slug": null,
+    "format": "Offline",
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-14",
+    "location": "Uttara Campus, Dhaka",
+    "total_graduates": 26,
+    "title_image_url": "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+    "summary": "",
+    "gallery_images": [
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784973011/daffodil-smart-city_mvo3q3.png",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972735/nahid_onui3j.jpg",
+      "https://res.cloudinary.com/rpl43irf/image/upload/v1784972741/tanvir_bewiy6.png"
+    ],
+    "is_featured": false
+  }
+]

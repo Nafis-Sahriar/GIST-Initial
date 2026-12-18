@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Livenza Group",
+    "slug": "livenza-group",
+    "badge_code": "LI",
+    "partner_type": "PARENT ECOSYSTEM",
+    "description": "Diversified conglomerate focused on sustainable development, clean energy, electric mobility and industrial innovation. Institutional backbone of the institute via GESL, Noort Autos, BYD Bangladesh and ZERO Technologies.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/VWTTHF4f/livenza.png",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "name": "LESSO Solar",
+    "slug": "lesso-solar",
+    "badge_code": "LE",
+    "partner_type": "SOLAR TECHNOLOGY PARTNER — WORLD'S #2 SOLAR COMPANY",
+    "description": "A comprehensive solar energy company that researches, manufactures, and sells complete photovoltaic (PV) systems. Their products include solar panels, mounting brackets, inverters, and battery storage units — all designed to work together as an integrated power solution.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/d0DSMjrG/lesso.png",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "name": "BYD Bangladesh",
+    "slug": "byd-bangladesh",
+    "badge_code": "BY",
+    "partner_type": "EV TECHNOLOGY PARTNER — GLOBAL LEADER",
+    "description": "One of the world's largest new-energy vehicle manufacturers and the global leader in battery technology. Distributed locally by CG Runner BD Limited. Blade Battery redefined global EV safety.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/MyCf2bJ7/images-1.png",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "name": "ZERO Technologies",
+    "slug": "zero-technologies",
+    "badge_code": "ZE",
+    "partner_type": "GLOBAL HVAC SOLUTIONS PARTNER — CHINA",
+    "description": "A global HVAC solutions company based in China, manufacturing ACs, mini/multi-split systems, VRF systems, rooftop package units, chillers and heat pumps for residential, commercial and industrial use. One-stop HVAC provider with design consulting, installation training and after-sales service.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/MDkfqy7d/zero.png",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "name": "Daffodil International University",
+    "slug": "daffodil-international-university",
+    "badge_code": "DA",
+    "partner_type": "ACADEMIC PARTNER — PREMIER PRIVATE UNIVERSITY",
+    "description": "Provides the Ashulia Smart City campus infrastructure — lecture theaters, simulation labs, solar demo rooftops and EV stations. 8 polytechnics, 2 universities, 54+ concerns in the group.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/Z6qnt6Hz/Logo-DIU.png",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "name": "Skill.Jobs",
+    "slug": "skill-jobs",
+    "badge_code": "SK",
+    "partner_type": "EMPLOYMENT PARTNER — 10,000+ EMPLOYERS",
+    "description": "Bangladesh's premier employability and recruitment platform. Manages learner enrollment, program administration and graduate career placement across Bangladesh and ASEAN.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/Xr57LkDS/skilljobscolor.png",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "name": "Runner Group",
+    "slug": "runner-group",
+    "badge_code": "RU",
+    "partner_type": "STRATEGIC MOBILITY & AUTOMOTIVE ECOSYSTEM PARTNER",
+    "description": "Pioneer EV importer in Bangladesh training the next generation of EV charging technicians. Operates the BYD Bangladesh ecosystem alongside Noort Autos.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/MyPsPzbh/runner.jpg",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "name": "Noort Autos / Noor Autos Ltd.",
+    "slug": "noort-autos",
+    "badge_code": "NO",
+    "partner_type": "EV SALES & SERVICE ARM OF BYD BANGLADESH",
+    "description": "Official sales and service arm of BYD Bangladesh within the Runner Group ecosystem. Provides EV hardware and BYD-certified trainers for Days 13–14.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/5WRJTcbx/noorautos.png",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "name": "Fox ESS",
+    "slug": "fox-ess",
+    "badge_code": "FO",
+    "partner_type": "ENERGY STORAGE & INVERTER PARTNER — GLOBAL LEADER",
+    "description": "Fox ESS is a global renewable energy company that manufactures complete solar energy systems for homes and businesses. They produce inverters (micro, PV, and hybrid), batteries, EV chargers, heat pumps, and a cloud monitoring platform — all designed to work together as one integrated system. With operations in 70+ countries, over 3,400 employees, and 6 R&D centers, they are ranked as the No. 1 provider of residential energy storage systems globally. Their mission is to make clean, affordable solar energy accessible to everyone.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/Xfqwc0tx/foxess.png",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "name": "itel Energy",
+    "slug": "itel-energy",
+    "badge_code": "IT",
+    "partner_type": "RESIDENTIAL ENERGY STORAGE PARTNER — TRANSSION GROUP",
+    "description": "itel Energy is a residential energy storage brand under the Transsion Group, specializing in safe, reliable, and affordable power solutions for homes and small businesses. Core products include inverters, LiFePO4 batteries, portable power stations, all-in-one energy storage systems, and modular BESS for commercial use. Supports both on-grid and off-grid applications, with IEC, UN38.3, ROHS and SONCAP certified products primarily serving Africa, the Middle East and other regions with unreliable electricity.",
+    "meta_info": {},
+    "logo": "https://i.ibb.co.com/jvhZt5Dj/images.png",
+    "order": 10
+  }
+]

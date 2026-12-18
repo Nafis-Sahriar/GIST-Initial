@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "quote": "The 14-day program was the most practical and industry-relevant training I have ever attended. Within the first week I had already installed and commissioned a complete solar PV system. The LESSO Solar and BYD certifications immediately enhanced my professional profile, and I received a job offer before the program even ended.",
+    "author_role": "Electrical Engineering Graduate · Inaugural Batch 2026",
+    "author_name": "Inaugural Batch Graduate",
+    "avatar": "https://i.ibb.co.com/CpnZ29wh/4042356.png",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "quote": "The site visit to the Gazipur industrial facility was eye-opening — I saw real systems in full operation and learned from senior engineers. The PVsyst training alone was worth the entire program fee.",
+    "author_role": "Senior Electrical Technician · Energy Sector · Inaugural Batch 2026",
+    "author_name": "Senior Electrical Technician",
+    "avatar": "https://i.ibb.co.com/CpnZ29wh/4042356.png",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "quote": "I enrolled to expand my solar installation business. The entrepreneurship and project management content gave me tools I could apply immediately — BOQ preparation, client proposal writing and financial modeling for solar projects. My business revenue grew by 35% in the three months following the course.",
+    "author_role": "Solar Business Owner , Inaugural Batch 2026",
+    "author_name": "Solar Business Owner",
+    "avatar": "https://i.ibb.co.com/CpnZ29wh/4042356.png",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "quote": "I came from a government utility background with limited solar exposure. After 14 days, I could design, install and commission a complete rooftop system independently. The vendor certification from LESSO Solar has opened doors I did not know existed before this program.",
+    "author_role": "Technical Staff Member · Bangladesh Power Sector · Inaugural Batch 2026",
+    "author_name": "Power Sector Technical Staff",
+    "avatar": "https://i.ibb.co.com/CpnZ29wh/4042356.png",
+    "order": 4
+  }
+]

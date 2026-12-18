@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Lesso Solar",
+    "logo_url": "https://res.cloudinary.com/oystux7x/image/upload/v1794211522/lesso_ricydm.webp",
+    "category": "Solar PV Partner"
+  },
+  {
+    "id": 2,
+    "name": "ZERO Technology",
+    "logo_url": "https://res.cloudinary.com/oystux7x/image/upload/v1794210323/logo-Bk8NnsgV_ypobag.avif",
+    "category": "Clean-Tech Partner"
+  },
+  {
+    "id": 3,
+    "name": "iTel Energy",
+    "logo_url": "https://res.cloudinary.com/oystux7x/image/upload/v1794211637/itel-logo-DRHXYQoU_rmw90o.png",
+    "category": "Energy Storage Partner"
+  }
+]

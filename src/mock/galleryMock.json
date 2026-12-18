@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Solar Inverter Training",
+    "description": "Students configuring a solar inverter at the Gazipur facility.",
+    "category": "Training",
+    "image": "/images/gallery/lab-session-1.jpg",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "title": "BYD EV Charger Workshop",
+    "description": "Hands-on training with BYD EV charging stations.",
+    "category": "Training",
+    "image": "/images/gallery/ev-charger-training.jpg",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "title": "PVsyst Theory Class",
+    "description": "Theory class on PVsyst simulation at the DIU campus.",
+    "category": "Classroom",
+    "image": "/images/gallery/classroom-theory.jpg",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "title": "Certification Ceremony",
+    "description": "Inaugural batch students holding their LESSO Solar certifications.",
+    "category": "Graduation",
+    "image": "/images/gallery/group-photo.jpg",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "title": "Rooftop Solar Installation",
+    "description": "Practical rooftop solar panel mounting and wiring session.",
+    "category": "Training",
+    "image": "/images/gallery/rooftop-installation.jpg",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "title": "Battery Safety Training",
+    "description": "Technicians wearing PPE while testing high-voltage battery storage systems.",
+    "category": "Laboratory",
+    "image": "/images/gallery/safety-gear.jpg",
+    "order": 6
+  }
+]

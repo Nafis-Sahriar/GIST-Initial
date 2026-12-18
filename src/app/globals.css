@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-forest: #153D32;
+  --color-brand-forest-dark: #0E2B23;
+  --color-brand-ivory: #F5F2E9;
+  --color-brand-charcoal: #26312D;
+  --color-brand-gold: #B9A477;
+  --color-brand-sage: #DDE6DF;
+  --color-brand-white: #FFFFFF;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #26312D;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-brand-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-brand-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-brand-marquee {
+    animation: none;
+  }
+}

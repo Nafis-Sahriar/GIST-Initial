@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "title": "Battery Energy Storage Specialist",
+    "slug": "battery-energy-storage-specialist",
+    "tier": "short-certifications",
+    "tier_name": "Tier 1 — Short Certification Courses (14–30 Days)",
+    "duration": "21 DAYS",
+    "level_or_status": "INTERMEDIATE",
+    "description": "Li-ion/LFP technology, BMS, BESS installation, grid-scale storage design, solar-storage hybrid system integration with hands-on Gazipur lab sessions.",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "title": "EV Charging Infrastructure Designer",
+    "slug": "ev-charging-infrastructure-designer",
+    "tier": "short-certifications",
+    "tier_name": "Tier 1 — Short Certification Courses (14–30 Days)",
+    "duration": "21 DAYS",
+    "level_or_status": "INTERMEDIATE",
+    "description": "EV charging network planning, grid integration, smart load management (CSMS), multi-standard charger deployment across AC and DC platforms.",
+   
+    "order": 2
+  },
+  {
+    "id": 3,
+    "title": "Solar PV O&M Technician",
+    "slug": "solar-pv-om-technician",
+    "tier": "short-certifications",
+    "tier_name": "Tier 1 — Short Certification Courses (14–30 Days)",
+    "duration": "14 DAYS",
+    "level_or_status": "ENTRY-INTERMEDIATE",
+    "description": "Preventive maintenance, fault diagnostics, IV curve tracing, thermographic inspection, inverter troubleshooting, lifecycle asset management.",
+
+    "order": 3
+  },
+  {
+    "id": 4,
+    "title": "Solar Business & Entrepreneurship",
+    "slug": "solar-business-entrepreneurship",
+    "tier": "short-certifications",
+    "tier_name": "Tier 1 — Short Certification Courses (14–30 Days)",
+    "duration": "14 DAYS",
+    "level_or_status": "ALL LEVELS",
+    "description": "Business model development, client proposal writing, project costing, financial modeling, marketing for Bangladesh's solar installation market.",
+   
+    "order": 4
+  },
+  {
+    "id": 5,
+    "title": "Diploma in Renewable Energy Engineering",
+    "slug": "diploma-renewable-energy-engineering",
+    "tier": "professional-diplomas",
+    "tier_name": "Tier 2 — Professional Diploma Programs (3–6 Months)",
+    "duration": "6 MONTHS",
+    "level_or_status": "APPROVAL PENDING",
+    "description": "Full spectrum: solar PV, EV technology, BESS, grid integration, project management, entrepreneurship — multiple LESSO Solar & BYD certifications, capstone EPC project.",
+  
+    "order": 1
+  },
+  {
+    "id": 6,
+    "title": "Diploma in EV Technology",
+    "slug": "diploma-ev-technology",
+    "tier": "professional-diplomas",
+    "tier_name": "Tier 2 — Professional Diploma Programs (3–6 Months)",
+    "duration": "4 MONTHS",
+    "level_or_status": "APPROVAL PENDING",
+    "description": "Electric vehicle technology, EV charging infrastructure, battery systems, EV fleet management in partnership with BYD Bangladesh and Noor Autos.",
+    
+    "order": 2
+  },
+  {
+    "id": 7,
+    "title": "Diploma in Green Building Technology",
+    "slug": "diploma-green-building-technology",
+    "tier": "professional-diplomas",
+    "tier_name": "Tier 2 — Professional Diploma Programs (3–6 Months)",
+    "duration": "4 MONTHS",
+    "level_or_status": "APPROVAL PENDING",
+    "description": "Solar PV, ZERO Technologies HVAC, energy-efficient building design, LEED fundamentals, smart building automation.",
+    
+    "order": 3
+  },
+  {
+    "id": 8,
+    "title": "SCADA & IoT for Energy Management",
+    "slug": "scada-iot-energy-management",
+    "tier": "advanced-programs",
+    "tier_name": "Tier 3 — Advanced & Specialized Programs",
+    "duration": "30 DAYS",
+    "level_or_status": "ADVANCED",
+    "description": "Real-time monitoring, IoT sensor integration, SCADA configuration, predictive maintenance, remote fault detection, automation for solar farms, BESS and EV networks.",
+    
+    "order": 1
+  },
+  {
+    "id": 9,
+    "title": "Advanced Solar PV Engineering",
+    "slug": "advanced-solar-pv-engineering",
+    "tier": "advanced-programs",
+    "tier_name": "Tier 3 — Advanced & Specialized Programs",
+    "duration": "30 DAYS",
+    "level_or_status": "ADVANCED",
+    "description": "Utility-scale design, large-array engineering, advanced PVsyst workflows, financial modeling and project management for grid-scale plants.",
+    "order": 2
+  },
+  {
+    "id": 10,
+    "title": "Online & Blended Learning Platform",
+    "slug": "online-blended-learning-platform",
+    "tier": "blended-learning",
+    "tier_name": "Tier 4 — Online & Blended Learning Platform",
+    "duration": "SELF-PACED / LIVE",
+    "level_or_status": "GLOBAL ACCESS",
+    "description": "Recorded lectures, live virtual labs, simulation software access and online mentorship — extending Greenery certifications to learners anywhere in the world.",
+    "order": 1
+  }
+]

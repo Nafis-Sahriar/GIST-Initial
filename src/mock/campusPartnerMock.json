@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "eyebrow": "OFFICIAL CAMPUS PARTNER",
+  "name": "Daffodil International University",
+  "short_name": "DIU",
+  "tagline": "Where academic rigor meets real-world clean-energy engineering at Daffodil Smart City, Ashulia.",
+  "description": "Through a formal institutional MoU, Daffodil International University serves as the official campus host for Greenery Institute of Science & Technology—providing smart classrooms, PVsyst simulation labs, live rooftop solar arrays, and academic credentialing for Bangladesh's next generation of renewable energy professionals.",
+  "image_url": "https://res.cloudinary.com/oystux7x/image/upload/v1785492141/Screenshot_2026-07-31_160201_iswojy.png",
+  "image_alt": "Daffodil International University Campus — Official Campus Partner of Greenery Institute",
+  "highlights": [
+    "Academic-Industry Synergy — Formal MoU powering campus-based technical delivery and academic credentialing at Daffodil Smart City, Ashulia.",
+    "Hands-On Engineering Pathways — Full access to operational rooftop Solar PV arrays, PVsyst simulation labs, and on-campus EV charging stations.",
+    "Career & Workforce Readiness — Backed by the Daffodil Group and Skill.jobs ecosystem connecting certified graduates to 10,000+ employers."
+  ],
+  "cta_label": "Explore Our Collaboration",
+  "cta_href": "/partners"
+}

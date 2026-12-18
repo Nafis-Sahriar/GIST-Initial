@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "chapter_number": "01",
+    "title": "Solar PV System Design & Engineering",
+    "slug": "solar-pv-system-design",
+    "short_description": "Master the complete lifecycle of solar PV systems, from foundational cell principles to utility-scale optimization.",
+    "bullet_points": [
+      "PV principles, cell types, and module selection",
+      "String sizing & array layout architecture",
+      "PVsyst simulation & shading analysis",
+      "System optimization for residential, commercial, & utility scale"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": true,
+    "order": 1
+  },
+  {
+    "id": 2,
+    "chapter_number": "02",
+    "title": "EV Charging Infrastructure Technology",
+    "slug": "ev-charging-infrastructure",
+    "short_description": "Comprehensive training on EV charging network deployment, including global standards and smart grid integration.",
+    "bullet_points": [
+      "AC/DC charging systems & Level 1/2/3 charger topologies",
+      "CCS, CHAdeMO, and GB-T global standard compliance",
+      "Smart load management & V2G (Vehicle-to-Grid) fundamentals",
+      "Grid-connected EV deployment & BYD hardware commissioning"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": true,
+    "order": 2
+  },
+  {
+    "id": 3,
+    "chapter_number": "03",
+    "title": "Battery Storage Systems & BMS",
+    "slug": "battery-storage-systems",
+    "short_description": "Deep dive into advanced battery chemistries, thermal management, and BESS integration for hybrid energy grids.",
+    "bullet_points": [
+      "Li-ion, LFP, lead-acid, & flow battery chemistry analysis",
+      "BMS architecture & State-of-Charge (SoC) monitoring",
+      "Thermal management & cycle life optimization",
+      "BESS integration with hybrid solar and EV charging hubs"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": true,
+    "order": 3
+  },
+  {
+    "id": 4,
+    "chapter_number": "04",
+    "title": "Electrical Installation & Safety",
+    "slug": "electrical-installation-safety",
+    "short_description": "Essential protocols for electrical safety, regulatory compliance, and hazard mitigation in high-voltage environments.",
+    "bullet_points": [
+      "LV/MV wiring & circuit protection design",
+      "Earthing, grounding, & arc flash mitigation techniques",
+      "BNBC & BPDB electrical safety code compliance",
+      "Fire safety protocols & PPE operational requirements"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": true,
+    "order": 4
+  },
+  {
+    "id": 5,
+    "chapter_number": "05",
+    "title": "Grid Integration & Net Metering",
+    "slug": "grid-integration-net-metering",
+    "short_description": "Understand utility interconnection standards, net metering policies, and strategies for maintaining grid stability.",
+    "bullet_points": [
+      "Grid synchronization & utility-grade inverter requirements",
+      "BPDB interconnection standards & net metering policies",
+      "Export tariffs & Power Purchase Agreements (PPA)",
+      "Regulatory compliance & grid stability analysis"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 5
+  },
+  {
+    "id": 6,
+    "chapter_number": "06",
+    "title": "Project Management, Costing & Procurement",
+    "slug": "project-management-costing",
+    "short_description": "Equip yourself with the tools to manage EPC project lifecycles, from cost estimation to stakeholder communication.",
+    "bullet_points": [
+      "Bill of Quantities (BOQ) preparation & cost estimation",
+      "Gantt chart scheduling & contractor supervision",
+      "Tender documentation & EPC delivery frameworks",
+      "Stakeholder communication & lifecycle risk management"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 6
+  },
+  {
+    "id": 7,
+    "chapter_number": "07",
+    "title": "Entrepreneurship & Clean-Tech Business",
+    "slug": "entrepreneurship-cleantech",
+    "short_description": "Transform technical expertise into successful clean-tech ventures with modern startup finance and commercialization strategies.",
+    "bullet_points": [
+      "Business Model Canvas tailored for green tech ventures",
+      "Startup finance, valuation, & market analysis",
+      "Investor pitch deck creation & commercialization strategies",
+      "Clean-tech venture building with board mentorship"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 7
+  },
+  {
+    "id": 8,
+    "chapter_number": "08",
+    "title": "Operation, Maintenance & Commissioning",
+    "slug": "operation-maintenance-commissioning",
+    "short_description": "Learn to diagnose, maintain, and optimize renewable energy assets for maximum long-term operational efficiency.",
+    "bullet_points": [
+      "Preventive maintenance schedules & operational workflows",
+      "Fault diagnostics, IV curve tracing, & thermography",
+      "Inverter troubleshooting & grid-interface repairs",
+      "Long-term renewable asset management strategies"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 8
+  },
+  {
+    "id": 9,
+    "chapter_number": "09",
+    "title": "Environmental Studies & RE Policy",
+    "slug": "environmental-studies-re-policy",
+    "short_description": "Navigate national renewable energy targets, environmental impact assessments, and climate-aligned engineering principles.",
+    "bullet_points": [
+      "Bangladesh Renewable Energy policy framework & legal guidelines",
+      "SREDA targets & national grid transition roadmaps",
+      "Environmental Impact Assessment (EIA) protocols",
+      "Sustainability principles & climate-aligned engineering"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 9
+  },
+  {
+    "id": 10,
+    "chapter_number": "10",
+    "title": "PVsyst & Digital Simulation Tools",
+    "slug": "pvsyst-digital-simulation",
+    "short_description": "Gain proficiency in industry-standard digital simulation tools for designing bankable utility-scale solar projects.",
+    "bullet_points": [
+      "Professional PVsyst workflow & 3D scene construction",
+      "Meteo climate data integration & horizon shading analysis",
+      "Yield optimization & degradation modeling",
+      "Financial report generation for bankable utility projects"
+    ],
+    "image": "https://i.ibb.co.com/DHYVtTMs/solargreen.jpg",
+    "is_featured": false,
+    "order": 10
+  }
+]

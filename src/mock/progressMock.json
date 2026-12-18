@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Inception & Greenery Energy Solution Partnership",
+    "slug": "inception-greenery-energy-partnership",
+    "date_label": "Late 2025",
+    "description": "Greenery Energy Solution established GIST as Bangladesh's first specialized Science & Technology Institute focused exclusively on Solar PV and EV Charging Technology. The vision was set to bridge the critical hands-on skills gap in Bangladesh's rapidly growing clean-energy ecosystem.",
+    "image": "/images/progress/inception.jpg",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "title": "Academic Alliance with Daffodil International University",
+    "slug": "academic-alliance-daffodil",
+    "date_label": "Q1 2026",
+    "description": "Secured strategic academic infrastructure at the DIU Ashulia Smart City campus. This partnership opened access to state-of-the-art lecture halls, simulation labs, rooftop solar demo setups, and EV charging research stations for upcoming engineering cohorts.",
+    "image": "/images/progress/daffodil-partnership.jpg",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "title": "Global Ecosystem Onboarding: LESSO Solar, BYD & Fox ESS",
+    "slug": "global-ecosystem-onboarding",
+    "date_label": "Q2 2026",
+    "description": "Formed direct technological training collaborations with global clean-energy giants including LESSO Solar, BYD Bangladesh, Fox ESS, and itel Energy to provide vendor-backed certifications and real-world commissioning hardware to learners.",
+    "image": "/images/progress/global-partners.jpg",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "title": "Inaugural 14-Day Flagship Program Rollout",
+    "slug": "inaugural-flagship-program-rollout",
+    "date_label": "Mid 2026",
+    "description": "Successfully onboarded and graduated the inaugural batch of engineers and technicians. Learners completed hands-on grid-tied inverter commissioning, PVsyst simulation workflows, and practical high-voltage EV charger installations at the Gazipur industrial facility.",
+    "image": "/images/progress/flagship-batch.jpg",
+    "order": 4
+  }
+]

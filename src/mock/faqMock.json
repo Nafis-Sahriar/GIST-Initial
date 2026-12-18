@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "question": "Who is this program designed for?",
+    "answer": "The 14-Day Solar PV & EV Charger training is open to anyone with a minimum SSC/HSC qualification. A BSc or Diploma in Engineering is preferred but not required. Both fresh graduates and working professionals are welcome.",
+    "category": "enrollment",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "question": "What language is training delivered in?",
+    "answer": "Training is primarily conducted in Bangla, with English technical terminology, standard engineering datasheets, and software interfaces (such as PVsyst) used throughout.",
+    "category": "general",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "question": "Is prior experience required?",
+    "answer": "No prior solar or EV experience is required. The curriculum builds foundational knowledge from the ground up before advancing to practical hands-on commissioning.",
+    "category": "enrollment",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "question": "What certifications do I receive?",
+    "answer": "Graduates receive the GIST Professional Certificate along with vendor-backed certifications from LESSO Solar and BYD Bangladesh upon successful completion of practical assessments.",
+    "category": "certification",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "question": "Are certifications recognized outside Bangladesh?",
+    "answer": "Yes, LESSO Solar and BYD are global industry leaders. Their vendor certifications align with international solar installation and EV charger commissioning standards.",
+    "category": "certification",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "question": "Where does training take place?",
+    "answer": "Theory and simulation classes are held at the Daffodil International University (DIU) Ashulia campus, with practical industrial lab sessions at the Gazipur facility.",
+    "category": "general",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "question": "Are weekend batches available?",
+    "answer": "Yes, flexible weekend and evening schedule options are available for working engineers and corporate professionals.",
+    "category": "enrollment",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "question": "What equipment do I need to bring?",
+    "answer": "All core hardware, testing tools, safety gear (PPE), and software access are provided by GIST. Learners only need to bring a personal laptop for simulation exercises.",
+    "category": "general",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "question": "Does the institute provide job placement?",
+    "answer": "Yes, through our partnership with Skill.Jobs and our corporate partner network (including Noort Autos, Runner Group, and Greenery Energy), top performers receive direct interview referrals.",
+    "category": "career",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "question": "What salary can I expect?",
+    "answer": "Entry-level technicians and junior solar engineers in Bangladesh typically earn starting salaries between 25,000–45,000 BDT/month, with rapid growth potential in EPC and commercial installation firms.",
+    "category": "career",
+    "order": 10
+  },
+  {
+    "id": 11,
+    "question": "Can I start my own business?",
+    "answer": "Absolutely. Chapter 07 of our curriculum specifically covers solar entrepreneurship, BOQ preparation, proposal writing, and clean-tech venture building.",
+    "category": "career",
+    "order": 11
+  },
+  {
+    "id": 12,
+    "question": "What is the batch size, and why is it limited?",
+    "answer": "Batches are strictly capped at 25–30 students to guarantee hands-on lab access, personal hardware interaction, and direct instructor mentorship.",
+    "category": "enrollment",
+    "order": 12
+  },
+  {
+    "id": 13,
+    "question": "Will diploma programs be available?",
+    "answer": "Yes, 3–6 month Professional Diploma programs in Renewable Energy Engineering, EV Technology, and Green Building are in development for upcoming terms.",
+    "category": "general",
+    "order": 13
+  }
+]
